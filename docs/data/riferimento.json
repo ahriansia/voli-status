@@ -1,298 +1,389 @@
 {
-  "aggiornato": "2026-12-28T08:41:00+01:00",
-  "totaleMonitorati": 3,
-  "nota": "Prezzi 'a partire da' letti dalle pagine tariffe pubbliche delle compagnie. Per novembre/dicembre 2027 non c'e' ancora nessun prezzo: data e numero di volo sono null finche' non escono tariffe su un volo preciso.",
-  "tratte": [
-    {
-      "gruppo": "Italia-Seul-Italia",
-      "compagnia": "Korean Air",
-      "da": "FCO",
-      "a": "ICN",
-      "cabina": "economy",
-      "tipo": "andata e ritorno",
-      "periodo": "settembre 2027",
-      "data": null,
-      "numeroVolo": null,
-      "prezzo": 846,
-      "prezzoMinimo": 744,
-      "variazione": 0,
-      "valuta": "EUR"
-    },
-    {
-      "gruppo": "Italia-Tokyo-Italia",
-      "compagnia": "ITA Airways",
-      "da": "FCO",
-      "a": "HND",
-      "cabina": "economy",
-      "tipo": "andata e ritorno",
-      "periodo": "gennaio-febbraio 2027",
-      "data": null,
-      "numeroVolo": null,
-      "prezzo": 1009,
-      "prezzoMinimo": 1008,
-      "variazione": 0,
-      "valuta": "EUR"
-    },
-    {
-      "gruppo": "Italia-Seul business",
-      "compagnia": "Korean Air",
-      "da": "FCO",
-      "a": "ICN",
-      "cabina": "business",
-      "tipo": "solo andata",
-      "periodo": "novembre-dicembre 2027",
-      "data": null,
-      "numeroVolo": null,
-      "prezzo": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
-    }
-  ],
-  "viaggio": {
-    "andata": {
-      "da": "FCO",
-      "a": "ICN",
-      "compagnia": null,
-      "data": null,
-      "numeroVolo": null,
-      "prezzo": null
-    },
-    "ritorno": {
-      "da": "HND",
-      "a": "FCO",
-      "compagnia": null,
-      "data": null,
-      "numeroVolo": null,
-      "prezzo": null
-    },
-    "totale": null,
-    "valuta": "EUR"
+ "aggiornato": "2026-12-28T08:41:00+01:00",
+ "totaleMonitorati": 8,
+ "nota": "Prezzi 'a partire da' letti dalle pagine tariffe pubbliche delle compagnie. Per novembre/dicembre 2027 non c'e' ancora nessun prezzo: data e numero di volo sono null finche' non escono tariffe su un volo preciso.",
+ "tratte": [
+  {
+   "gruppo": "Italia-Seul-Italia",
+   "compagnia": "Korean Air",
+   "da": "FCO",
+   "a": "ICN",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "settembre 2027",
+   "data": null,
+   "numeroVolo": null,
+   "prezzo": 846,
+   "prezzoMinimo": 744,
+   "variazione": 0,
+   "valuta": "EUR",
+   "lettoIl": "2026-10-16",
+   "notaFonte": "copia della pagina Korean Air del 16/10/2026"
   },
-  "combinazioni": [
+  {
+   "gruppo": "Italia-Tokyo-Italia",
+   "compagnia": "ITA Airways",
+   "da": "FCO",
+   "a": "HND",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "gennaio-febbraio 2027",
+   "data": null,
+   "numeroVolo": null,
+   "prezzo": 1009,
+   "prezzoMinimo": 1008,
+   "variazione": 0,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-28",
+   "notaFonte": null
+  },
+  {
+   "gruppo": "Italia-Seul business",
+   "compagnia": "Korean Air",
+   "da": "FCO",
+   "a": "ICN",
+   "cabina": "business",
+   "tipo": "solo andata",
+   "periodo": "novembre-dicembre 2027",
+   "data": null,
+   "numeroVolo": null,
+   "prezzo": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-28",
+   "notaFonte": "la pagina non pubblica tariffe business"
+  },
+  {
+   "gruppo": "Italia-Tokyo-Italia",
+   "compagnia": "Japan Airlines",
+   "da": "FCO",
+   "a": "TYO",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "28 settembre - 13 ottobre 2027",
+   "data": "2027-09-28",
+   "numeroVolo": null,
+   "prezzo": 1084,
+   "prezzoMinimo": 1084,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-21",
+   "notaFonte": "1 scalo, copia della pagina del 21/12; da Roma (aeroporto non indicato)"
+  },
+  {
+   "gruppo": "Italia-Tokyo-Italia",
+   "compagnia": "Japan Airlines",
+   "da": "FCO",
+   "a": "TYO",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "7 ottobre - 28 ottobre 2027",
+   "data": "2027-10-07",
+   "numeroVolo": null,
+   "prezzo": 1318,
+   "prezzoMinimo": 1318,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-21",
+   "notaFonte": "1 scalo, copia della pagina del 21/12; da Roma (aeroporto non indicato)"
+  },
+  {
+   "gruppo": "Italia-Tokyo-Italia",
+   "compagnia": "Japan Airlines",
+   "da": "FCO",
+   "a": "TYO",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "23 novembre - 7 dicembre 2027",
+   "data": "2027-11-23",
+   "numeroVolo": null,
+   "prezzo": 968,
+   "prezzoMinimo": 968,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-21",
+   "notaFonte": "1 scalo, copia della pagina del 21/12"
+  },
+  {
+   "gruppo": "Italia-Tokyo-Italia",
+   "compagnia": "Japan Airlines",
+   "da": "FCO",
+   "a": "HND",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "1 dicembre - 16 dicembre 2027",
+   "data": "2027-12-01",
+   "numeroVolo": null,
+   "prezzo": 1158,
+   "prezzoMinimo": 1158,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-21",
+   "notaFonte": "1 scalo, copia della pagina del 21/12; da Roma (aeroporto non indicato)"
+  },
+  {
+   "gruppo": "Italia-Seul-Italia",
+   "compagnia": "Etihad",
+   "da": "FCO",
+   "a": "ICN",
+   "cabina": "economy",
+   "tipo": "andata e ritorno",
+   "periodo": "6 ottobre - 22 ottobre 2027",
+   "data": "2027-10-06",
+   "numeroVolo": null,
+   "prezzo": 739,
+   "prezzoMinimo": 739,
+   "variazione": null,
+   "valuta": "EUR",
+   "lettoIl": "2026-12-29",
+   "notaFonte": "1 scalo ad Abu Dhabi; tariffa vista di recente"
+  }
+ ],
+ "viaggio": {
+  "andata": {
+   "da": "FCO",
+   "a": "ICN",
+   "compagnia": null,
+   "data": null,
+   "numeroVolo": null,
+   "prezzo": null
+  },
+  "ritorno": {
+   "da": "HND",
+   "a": "FCO",
+   "compagnia": null,
+   "data": null,
+   "numeroVolo": null,
+   "prezzo": null
+  },
+  "totale": null,
+  "valuta": "EUR"
+ },
+ "combinazioni": [
+  {
+   "tappe": [
     {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "KIX",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "KIX",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
+     "da": "FCO",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
     },
     {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "HND",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "HND",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
+     "da": "ICN",
+     "a": "KIX",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
     },
     {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "KIX",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "KIX",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
-    },
-    {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "HND",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "HND",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
-    },
-    {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "SDJ",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "SDJ",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
-    },
-    {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "HIJ",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "HIJ",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
-    },
-    {
-      "tappe": [
-        {
-          "da": "FCO",
-          "a": "ICN",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "ICN",
-          "a": "FUK",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        },
-        {
-          "da": "FUK",
-          "a": "FCO",
-          "compagnia": null,
-          "data": null,
-          "scali": null,
-          "prezzo": null
-        }
-      ],
-      "totale": null,
-      "prezzoMinimo": null,
-      "variazione": null,
-      "valuta": "EUR"
+     "da": "KIX",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
     }
-  ]
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "HND",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "HND",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "KIX",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "KIX",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "HND",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "HND",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "SDJ",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "SDJ",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "HIJ",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "HIJ",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  },
+  {
+   "tappe": [
+    {
+     "da": "FCO",
+     "a": "ICN",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "ICN",
+     "a": "FUK",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    },
+    {
+     "da": "FUK",
+     "a": "FCO",
+     "compagnia": null,
+     "data": null,
+     "scali": null,
+     "prezzo": null
+    }
+   ],
+   "totale": null,
+   "prezzoMinimo": null,
+   "variazione": null,
+   "valuta": "EUR"
+  }
+ ]
 }
