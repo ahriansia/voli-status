@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node collector/command.js
+      - run: node collector/command.js && node collector/widget.js
         env:
           REPLY_FILE: ${{ runner.temp }}/reply.txt
       - name: Salva e rispondi

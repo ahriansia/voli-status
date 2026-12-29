@@ -1,5 +1,5 @@
 // Controllo automatico: node collector/collect.js [--force]
-const fs=require('fs'),path=require('path'),E=require('../docs/engine.js'),L=require('./lib.js'),S=require('./sources.js');
+const fs=require('fs'),path=require('path'),E=require('../docs/engine.js'),L=require('./lib.js'),S=require('./sources.js'),{widget}=require('./widget.js');
 const DIR=process.env.DATA_DIR||path.join(__dirname,'../docs/data');
 const rd=(f,d)=>{const p=path.join(DIR,f+'.json');if(!fs.existsSync(p))return d;return JSON.parse(fs.readFileSync(p,'utf8'))};
 const wr=(f,x)=>{const p=path.join(DIR,f+'.json');fs.mkdirSync(DIR,{recursive:true});fs.writeFileSync(p+'.tmp',JSON.stringify(x,null,1));fs.renameSync(p+'.tmp',p)};
@@ -28,7 +28,7 @@ async function run({now=new Date().toISOString(),force=false,log=console.log}={}
  for(const a of alog.filter(a=>a.sent===false&&Date.parse(now)-Date.parse(a.at)<3*864e5)){try{const r=await S.telegram((a.prio==='alta'?'🔴 ':'')+a.text);if(r===null){a.sent=null;continue}a.sent=true;mark('Telegram',true)}catch(e){mark('Telegram',false,e.message);break}}
  Object.assign(status,{checkedAt:now,best:best?{price:Math.round(best.price),t:best.t}:null,configured:{serpapi:!!sk,travelpayouts:!!tk,telegram:!!(process.env.TELEGRAM_BOT_TOKEN&&process.env.TELEGRAM_CHAT_ID)}});
  const ref=process.env.REF_FILE||path.join(__dirname,'../voli-status.json');if(fs.existsSync(ref))try{wr('riferimento',JSON.parse(fs.readFileSync(ref,'utf8')))}catch{log('ERR voli-status.json non leggibile')}
- wr('config',cfg);wr('fares',fares);wr('offers',offers);wr('history',past);wr('promos',promos.slice(-100));wr('alerts',alog.slice(-200));wr('watch',watch);wr('status',status);
+ wr('config',cfg);wr('fares',fares);wr('offers',offers);wr('history',past);wr('promos',promos.slice(-100));wr('alerts',alog.slice(-200));wr('watch',watch);wr('status',status);wr('widget',widget({cfg,fares,offers,history:past,checkedAt:now,now}));
  log('Miglior totale:',best?best.price+' €':'nessuno','| nuovi avvisi:',alerts.length);return{best,alerts,status}}
 module.exports={run,rd,wr,DIR};
 if(require.main===module)run({force:process.argv.includes('--force')}).catch(e=>{console.error('Controllo fallito:',e.message);process.exit(1)});
