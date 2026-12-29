@@ -1,1 +1,55 @@
-{"pax":2,"bag":false,"stops":1,"eff":10,"budget":800,"tiers":[600,700,800,900,1100],"from":"2027-10-01","to":"2027-12-31","prefFrom":"2027-10-20","prefTo":"2027-11-15","airports":{"FCO":true,"MXP":true,"BLQ":true,"FLR":true,"PSA":true,"VCE":true,"ICN":true,"GMP":true,"PUS":true,"HND":true,"NRT":true,"KIX":true,"SDJ":true,"HIJ":true,"FUK":true},"access":{"FCO":0,"MXP":40,"BLQ":0,"FLR":0,"PSA":0,"VCE":35},"w":{"hour":8,"stop":20,"self":60,"day":40,"fav":30},"alerts":{"tier":2,"drop":15},"everyDays":1}
+{
+ "pax": 2,
+ "bag": false,
+ "stops": 1,
+ "eff": 10,
+ "budget": 800,
+ "tiers": [
+  600,
+  700,
+  800,
+  900,
+  1100
+ ],
+ "from": "2027-10-01",
+ "to": "2027-12-31",
+ "prefFrom": "2027-10-20",
+ "prefTo": "2027-11-15",
+ "airports": {
+  "FCO": true,
+  "MXP": true,
+  "BLQ": true,
+  "FLR": true,
+  "PSA": true,
+  "VCE": true,
+  "ICN": true,
+  "GMP": true,
+  "PUS": true,
+  "HND": true,
+  "NRT": true,
+  "KIX": true,
+  "SDJ": true,
+  "HIJ": true,
+  "FUK": true
+ },
+ "access": {
+  "FCO": 0,
+  "MXP": 40,
+  "BLQ": 0,
+  "FLR": 0,
+  "PSA": 0,
+  "VCE": 35
+ },
+ "w": {
+  "hour": 8,
+  "stop": 20,
+  "self": 60,
+  "day": 40,
+  "fav": 30
+ },
+ "alerts": {
+  "tier": 2,
+  "drop": 15
+ },
+ "everyDays": 1
+}
