@@ -68,5 +68,231 @@
     },
     "totale": null,
     "valuta": "EUR"
-  }
+  },
+  "combinazioni": [
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "KIX",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "KIX",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "HND",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "HND",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "KIX",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "KIX",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "HND",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "HND",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "SDJ",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "SDJ",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "HIJ",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "HIJ",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    },
+    {
+      "tappe": [
+        {
+          "da": "FCO",
+          "a": "ICN",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "ICN",
+          "a": "FUK",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        },
+        {
+          "da": "FUK",
+          "a": "FCO",
+          "compagnia": null,
+          "data": null,
+          "scali": null,
+          "prezzo": null
+        }
+      ],
+      "totale": null,
+      "prezzoMinimo": null,
+      "variazione": null,
+      "valuta": "EUR"
+    }
+  ]
 }
