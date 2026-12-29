@@ -15,7 +15,7 @@ const clean=(offers,now)=>offers.filter(o=>dif(o.foundAt.slice(0,10),now.slice(0
 // ---------- avvisi ----------
 const P={alta:3,media:2,bassa:1},eur=n=>Math.round(n)+' €';
 function priceAlerts(best,hist,cfg){if(!best)return[];const a=[],p=Math.round(best.price),v=hist.map(h=>h.best),L=best.legs,trip=L.map(l=>`${l.from}-${l.to} ${l.date.slice(8)}/${l.date.slice(5,7)}`).join(', ');
- const min=v.length?Math.min(...v):null,avg=v.length?v.reduce((x,y)=>x+y)/v.length:null,add=(key,prio,title)=>a.push({key,type:'prezzo',prio,title,text:`${title}: ${eur(p)} a persona (${E.TN[best.t]}). ${trip}. Fonte: ${best.source}${best.confirm?', da confermare sul sito':''}.${best.layCheck?` Scalo da verificare: deve durare almeno ${cfg.layover} ore.`:''}`});
+ const min=v.length?Math.min(...v):null,avg=v.length?v.reduce((x,y)=>x+y)/v.length:null,add=(key,prio,title)=>a.push({key,type:'prezzo',prio,title,text:`${title}: ${eur(p)} a persona (${E.TN[best.t]}). ${trip}. Fonte: ${best.source}${best.confirm?', da confermare sul sito':''}.${best.layCheck?` Scalo da verificare: deve durare al massimo ${cfg.layover} ore.`:''}`});
  if(best.t===0)add('ecc:'+Math.floor(p/20),'alta','Prezzo eccezionale');
  else if(p<=cfg.budget)add('budget:'+Math.floor(p/20),'alta','Sotto il budget');
  else if(best.t<=cfg.alerts.tier)add('soglia:'+best.t+':'+Math.floor(p/20),'media','Prezzo '+E.TN[best.t].toLowerCase());

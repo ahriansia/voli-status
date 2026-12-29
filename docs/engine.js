@@ -27,8 +27,8 @@ const itOf=l=>l.length===3?itById[[grp(l[0].to),grp(l[1].from),grp(l[1].to),grp(
 const itName=i=>'Italia → '+i.g.map(x=>CITY[x]).filter((x,k,a)=>k===0||x!==a[k-1]).join(' → ')+' → Italia';
 // Aeroporti ammessi per gruppo; Gimpo solo per i voli regionali
 const ports=(g,cfg,inter)=>Object.keys(AIR).filter(a=>AIR[a][1]===g&&cfg.airports[a]&&!(inter&&a==='GMP'));
-// Scalo minimo in ore (0 = nessun limite). Senza durata nota non si indovina: il volo resta "da verificare"
-const layOf=(l,cfg)=>!cfg.layover||l.stops===0?'ok':l.lay==null?'check':l.lay>=cfg.layover*60?'ok':'short';
+// Scalo massimo in ore (0 = nessun limite). Senza durata nota non si indovina: il volo resta "da verificare"
+const layOf=(l,cfg)=>!cfg.layover||l.stops===0?'ok':l.lay==null?'check':l.lay<=cfg.layover*60?'ok':'long';
 const tier=(p,t)=>{const i=t.findIndex(x=>p<x);return i<0?t.length:i};
 function assess(o,cfg,today){const L=o.legs,it=itOf(L),w=cfg.w;let bagKnown=true,bag=0;
  if(cfg.bag&&!L.every(l=>l.bag===true)){if(typeof o.bagFee==='number')bag=o.bagFee;else bagKnown=false}
@@ -38,11 +38,11 @@ function assess(o,cfg,today){const L=o.legs,it=itOf(L),w=cfg.w;let bagKnown=true
  const pen=hrs*w.hour+st*w.stop+(o.self?w.self:0)+dd*w.day-(it&&it.pri==='A'?w.fav:0);
  const t=tier(price,cfg.tiers),old=o.foundAt?dif(o.foundAt.slice(0,10),today)>14:false;
  return{...o,it,layCheck:L.some(l=>layOf(l,cfg)==='check'),price,bag,bagKnown,acc,train,extra:acc+train,pen,eff,weighted:Math.round(price+acc+train+pen),t,old,awk:t<=2&&acc+train+pen>250,maxStops:Math.max(0,...inter.map(l=>l.stops||0))}}
-const allowed=(o,cfg)=>o.legs.every(l=>layOf(l,cfg)!=='short')&&o.legs.every(l=>cfg.airports[l.from]&&cfg.airports[l.to])&&[o.legs[0],o.legs[o.legs.length-1]].every(l=>(l.stops||0)<=cfg.stops)&&o.legs[0].date>=cfg.from&&o.legs[o.legs.length-1].date<=cfg.to;
+const allowed=(o,cfg)=>o.legs.every(l=>layOf(l,cfg)!=='long')&&o.legs.every(l=>cfg.airports[l.from]&&cfg.airports[l.to])&&[o.legs[0],o.legs[o.legs.length-1]].every(l=>(l.stops||0)<=cfg.stops)&&o.legs[0].date>=cfg.from&&o.legs[o.legs.length-1].date<=cfg.to;
 // Biglietti separati: unisce le tariffe di sola andata per data. fares: {'FCO-ICN':{from,to,stops,days:{data:prezzo},source,checkedAt}}
 function combine(fares,cfg){const F=Object.values(fares).filter(f=>cfg.airports[f.from]&&cfg.airports[f.to]);if(!F.length)return[];
  const memo={},IT=['IT'];const leg=(ga,gb,date,inter)=>{const k=ga+gb+date;if(k in memo)return memo[k];let b=null;
-  for(const f of F){if(grp(f.from)!==ga||grp(f.to)!==gb)continue;if(inter&&((f.stops??1)>cfg.stops||f.from==='GMP'||f.to==='GMP'))continue;const p=f.days&&f.days[date];if(typeof p!=='number'||(inter&&(f.info?.[date]?.s??0)>cfg.stops)||layOf({stops:f.info?.[date]?.s,lay:f.info?.[date]?.lay},cfg)==='short')continue;
+  for(const f of F){if(grp(f.from)!==ga||grp(f.to)!==gb)continue;if(inter&&((f.stops??1)>cfg.stops||f.from==='GMP'||f.to==='GMP'))continue;const p=f.days&&f.days[date];if(typeof p!=='number'||(inter&&(f.info?.[date]?.s??0)>cfg.stops)||layOf({stops:f.info?.[date]?.s,lay:f.info?.[date]?.lay},cfg)==='long')continue;
    const c=p+(ga==='IT'?cfg.access[f.from]||0:0)+(gb==='IT'?cfg.access[f.to]||0:0);if(!b||c<b.c)b={c,p,f}}return memo[k]=b};
  const out={};for(let D=cfg.from;D<=cfg.to;D=addD(D,1))for(const it of ITIN){const g=it.g,a=leg('IT',g[0],D,1);if(!a)continue;
   for(const e of[-2,-1,0,1,2,3].map(x=>cfg.eff+x)){const R=addD(D,e+1);if(R>cfg.to)continue;const c=leg(g[3],'IT',R,1);if(!c)continue;
