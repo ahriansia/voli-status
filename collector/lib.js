@@ -15,7 +15,7 @@ const clean=(offers,now)=>offers.filter(o=>dif(o.foundAt.slice(0,10),now.slice(0
 // ---------- avvisi ----------
 const P={alta:3,media:2,bassa:1},eur=n=>Math.round(n)+' €';
 function priceAlerts(best,hist,cfg){if(!best)return[];const a=[],p=Math.round(best.price),v=hist.map(h=>h.best),L=best.legs,trip=L.map(l=>`${l.from}-${l.to} ${l.date.slice(8)}/${l.date.slice(5,7)}`).join(', ');
- const min=v.length?Math.min(...v):null,avg=v.length?v.reduce((x,y)=>x+y)/v.length:null,add=(key,prio,title)=>a.push({key,type:'prezzo',prio,title,text:`${title}: ${eur(p)} a persona (${E.TN[best.t]}). ${trip}. Fonte: ${best.source}${best.confirm?', da confermare sul sito':''}.`});
+ const min=v.length?Math.min(...v):null,avg=v.length?v.reduce((x,y)=>x+y)/v.length:null,add=(key,prio,title)=>a.push({key,type:'prezzo',prio,title,text:`${title}: ${eur(p)} a persona (${E.TN[best.t]}). ${trip}. Fonte: ${best.source}${best.confirm?', da confermare sul sito':''}.${best.layCheck?` Scalo da verificare: deve durare almeno ${cfg.layover} ore.`:''}`});
  if(best.t===0)add('ecc:'+Math.floor(p/20),'alta','Prezzo eccezionale');
  else if(p<=cfg.budget)add('budget:'+Math.floor(p/20),'alta','Sotto il budget');
  else if(best.t<=cfg.alerts.tier)add('soglia:'+best.t+':'+Math.floor(p/20),'media','Prezzo '+E.TN[best.t].toLowerCase());
@@ -48,11 +48,11 @@ const collapse=a=>{const p=a.filter(x=>x.type==='prezzo').sort((x,y)=>P[y.prio]-
 // ---------- comandi e configurazione ----------
 function safeCfg(x){const n=(v,a,b,d)=>typeof v==='number'&&v>=a&&v<=b?v:d,D=E.DEF,dt=(v,d)=>/^2027-(09|1[0-2])-\d\d$/.test(v)&&!isNaN(Date.parse(v))?v:d;x=x&&typeof x==='object'?x:{};
  const obj=(o,d,a,b)=>Object.fromEntries(Object.keys(d).map(k=>[k,n(o?.[k],a,b,d[k])]));let t=Array.isArray(x.tiers)&&x.tiers.length===5&&x.tiers.every((v,i)=>typeof v==='number'&&v>0&&v<1e4&&(!i||v>x.tiers[i-1]))?x.tiers:D.tiers;
- return{pax:n(x.pax,1,9,D.pax),bag:x.bag===true,stops:n(x.stops,0,2,D.stops),eff:n(x.eff,7,20,D.eff),budget:n(x.budget,50,9999,D.budget),tiers:t,from:dt(x.from,D.from),to:dt(x.to,D.to),prefFrom:dt(x.prefFrom,D.prefFrom),prefTo:dt(x.prefTo,D.prefTo),
+ return{pax:n(x.pax,1,9,D.pax),bag:x.bag===true,stops:n(x.stops,0,2,D.stops),layover:n(x.layover,0,24,D.layover),eff:n(x.eff,7,20,D.eff),budget:n(x.budget,50,9999,D.budget),tiers:t,from:dt(x.from,D.from),to:dt(x.to,D.to),prefFrom:dt(x.prefFrom,D.prefFrom),prefTo:dt(x.prefTo,D.prefTo),
  airports:Object.fromEntries(Object.keys(D.airports).map(k=>[k,x.airports?.[k]!==false])),access:obj(x.access,D.access,0,999),w:obj(x.w,D.w,0,999),alerts:{tier:n(x.alerts?.tier,0,3,D.alerts.tier),drop:n(x.alerts?.drop,1,90,D.alerts.drop)},everyDays:n(x.everyDays,1,7,1)}}
 function safeWatch(x){const L=x?.legs;if(!Array.isArray(L)||L.length!==3)return null;const l=L.map(y=>({from:String(y?.from),to:String(y?.to),date:String(y?.date)}));if(!l.every(y=>E.AIR[y.from]&&E.AIR[y.to]&&/^202[78]-\d\d-\d\d$/.test(y.date)&&!isNaN(Date.parse(y.date))))return null;if(!(l[0].date<l[1].date&&l[1].date<l[2].date)||!E.itOf(l))return null;return{id:l.map(y=>y.from+y.to+y.date).join('_'),legs:l}}
 // Prezzo segnato a mano e inviato dalla dashboard
 function safeOffer(x,now){if(!x||typeof x!=='object')return null;const w=safeWatch(x),n=(v,a,b)=>typeof v==='number'&&v>=a&&v<=b?v:null,t=n(x.total,50,20000),s=(v,m)=>typeof v==='string'?v.replace(/[\u0000-\u001f]/g,' ').slice(0,m):'';if(!w||t==null||!/^m[a-z0-9]{6,12}$/.test(x.id||''))return null;
  const at=Date.parse(x.foundAt),ok=at<=Date.parse(now)+6e4&&Date.parse(now)-at<45*864e5;return{id:x.id,kind:['multicity','separati','ar'].includes(x.kind)?x.kind:'multicity',origin:'manuale',total:t,bagFee:n(x.bagFee,0,2000),self:x.self===true,source:s(x.source,60)||'Inserito a mano',note:s(x.note,200),url:/^https:\/\/[^\s"'<>]{3,400}$/.test(x.url||'')?x.url:'',foundAt:ok?new Date(at).toISOString():now,
- legs:w.legs.map((l,i)=>({...l,price:n(x.legs[i].price,0,20000),airline:s(x.legs[i].airline,60)||null,stops:n(x.legs[i].stops,0,3),dur:n(x.legs[i].dur,0,6000),bag:x.legs[i].bag===true||null}))}}
+ legs:w.legs.map((l,i)=>({...l,price:n(x.legs[i].price,0,20000),airline:s(x.legs[i].airline,60)||null,stops:n(x.legs[i].stops,0,3),dur:n(x.legs[i].dur,0,6000),lay:n(x.legs[i].lay,0,3000),bag:x.legs[i].bag===true||null}))}}
 module.exports={safeOffer,mergeCached,firstAlerts,routes,queue,quota,upsert,clean,priceAlerts,classify,rss,newPromos,promoAlert,openAlerts,dedupe,collapse,safeCfg,safeWatch,P};

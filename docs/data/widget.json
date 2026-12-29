@@ -11,6 +11,7 @@
  ],
  "prefFrom": "2027-10-20",
  "prefTo": "2027-11-15",
+ "layover": 3,
  "trips": [],
  "singles": {
   "out": [
@@ -22,6 +23,7 @@
     "stops": 1,
     "airline": "EY",
     "url": "https://www.aviasales.com/search/MXP2011ICN1?t=EY18267231001826834100001370MXPAUHICN_f0a504d33c23e37ad0a83d7d83f86222_36482&search_date=27122026&expected_price_uuid=01a2b77f-a4dd-8031-202e-f63cb413dae1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5s0kwc5eZsBtq0BXKWZOWQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=417",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -32,6 +34,7 @@
     "stops": 1,
     "airline": "TK",
     "url": "https://www.aviasales.com/search/FCO0711HND1?t=TK18255696001825703100001745FCOISTHND_45530d32e329b5351012f8fc5da3189b_54603&search_date=24122026&expected_price_uuid=01a2a774-a290-8030-e6e6-9d2eaa5447ed&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=-12ldkIgg5L9Ka7iryq6ag&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=615",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -42,6 +45,7 @@
     "stops": 1,
     "airline": "TG",
     "url": "https://www.aviasales.com/search/MXP1712HND1?t=TG18290487001829199300002030MXPBKKHND_dc763a10be24b48cf95b222aea61ea26_64943&search_date=22122026&expected_price_uuid=01a29e1b-f887-8031-6650-847a49e6d3cf&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TyJDjhEBBloiQNSStOPnag&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=735",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    }
   ],
@@ -54,6 +58,7 @@
     "stops": 0,
     "airline": "MM",
     "url": "https://www.aviasales.com/search/ICN1910KIX1?t=MM18239412001823947800000110ICNKIX_dc9c83c07ea6e9da6b7ed7ec0241a91a_5392&search_date=23122026&expected_price_uuid=01a2a309-cf1e-8030-2fa4-692097bb3685&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=61",
+    "layoverCheck": false,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -64,6 +69,7 @@
     "stops": 0,
     "airline": "MM",
     "url": "https://www.aviasales.com/search/GMP1910KIX1?t=MM18239514001823957700000105GMPKIX_0c6defc41362ebc90cd2eb032e1d60b2_6175&search_date=23122026&expected_price_uuid=01a2a309-cf1e-8030-2fa4-692097bb3685&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=70",
+    "layoverCheck": false,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -74,6 +80,7 @@
     "stops": 0,
     "airline": "MM",
     "url": "https://www.aviasales.com/search/KIX2410GMP1?t=MM18243876001824394500000115KIXGMP_be300f2291af660803542a46fa59676b_7324&search_date=29122026&expected_price_uuid=01a2c049-6b3e-8040-a2ff-7cae89308808&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P9bueo3zfz_2eQ3h7UHkWg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=84",
+    "layoverCheck": false,
     "seen": "2026-12-29T09:14:42.310Z"
    }
   ],
@@ -86,6 +93,7 @@
     "stops": 1,
     "airline": "VN",
     "url": "https://www.aviasales.com/search/KIX1811MXP1?t=VN18265320001826609700001775KIXHANMXP_73df32ffeb2622569368cae39fa88c78_35507&search_date=24122026&expected_price_uuid=01a2a9ed-71b8-8031-2f52-3a08775638c7&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=qy20HL7D84LbPD-8TMGrYg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=404",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -96,6 +104,7 @@
     "stops": 1,
     "airline": "VN",
     "url": "https://www.aviasales.com/search/NRT1510MXP1?t=VN18235926001823672400001750NRTHANMXP_ec9430978154e90530c6f012b91578e0_41598&search_date=24122026&expected_price_uuid=01a2a9fb-2a73-8040-aa9c-3351c98adb63&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=z1jvPH5yvGGLTg1UH7GbAQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=474",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    },
    {
@@ -106,6 +115,7 @@
     "stops": 1,
     "airline": "VN",
     "url": "https://www.aviasales.com/search/HND1510MXP1?t=VN18236181001823672400001325HNDHANMXP_de4a8413d9b057e185c3c9a6f80fda1e_41698&search_date=24122026&expected_price_uuid=01a2a9fb-2a73-8040-aa9c-3351c98adb63&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=cRQMBFp7LljPXjeZ4n26Dw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=475",
+    "layoverCheck": true,
     "seen": "2026-12-29T09:14:42.310Z"
    }
   ]
