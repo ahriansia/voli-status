@@ -1,6 +1,6 @@
 {
   "aggiornato": "2026-12-28T08:41:00+01:00",
-  "totaleMonitorati": 3,
+  "totaleMonitorati": 5,
   "nota": "Prezzi 'a partire da' letti dalle pagine tariffe pubbliche delle compagnie. Per novembre/dicembre 2027 non c'e' ancora nessun prezzo: data e numero di volo sono null finche' non escono tariffe su un volo preciso.",
   "tratte": [
     {
@@ -16,7 +16,9 @@
       "prezzo": 846,
       "prezzoMinimo": 744,
       "variazione": 0,
-      "valuta": "EUR"
+      "valuta": "EUR",
+      "lettoIl": "2026-10-16",
+      "notaFonte": "copia della pagina Korean Air del 16/10/2026"
     },
     {
       "gruppo": "Italia-Tokyo-Italia",
@@ -31,7 +33,9 @@
       "prezzo": 1009,
       "prezzoMinimo": 1008,
       "variazione": 0,
-      "valuta": "EUR"
+      "valuta": "EUR",
+      "lettoIl": "2026-12-28",
+      "notaFonte": null
     },
     {
       "gruppo": "Italia-Seul business",
@@ -46,7 +50,43 @@
       "prezzo": null,
       "prezzoMinimo": null,
       "variazione": null,
-      "valuta": "EUR"
+      "valuta": "EUR",
+      "lettoIl": "2026-12-28",
+      "notaFonte": "la pagina non pubblica tariffe business"
+    },
+    {
+      "gruppo": "Italia-Tokyo-Italia",
+      "compagnia": "Japan Airlines",
+      "da": "FCO",
+      "a": "TYO",
+      "cabina": "economy",
+      "tipo": "andata e ritorno",
+      "periodo": "23/11-07/12/2027",
+      "data": "2027-11-23",
+      "numeroVolo": null,
+      "prezzo": 968,
+      "prezzoMinimo": 968,
+      "variazione": null,
+      "valuta": "EUR",
+      "lettoIl": "2026-12-21",
+      "notaFonte": "con scalo; tariffa vista da altri utenti nelle 24h precedenti"
+    },
+    {
+      "gruppo": "Italia-Seul-Italia",
+      "compagnia": "Etihad",
+      "da": "FCO",
+      "a": "ICN",
+      "cabina": "economy",
+      "tipo": "andata e ritorno",
+      "periodo": "06/10-22/10/2027",
+      "data": "2027-10-06",
+      "numeroVolo": null,
+      "prezzo": 739,
+      "prezzoMinimo": 739,
+      "variazione": null,
+      "valuta": "EUR",
+      "lettoIl": "2026-12-29",
+      "notaFonte": "via Abu Dhabi; tariffa vista di recente"
     }
   ],
   "viaggio": {
