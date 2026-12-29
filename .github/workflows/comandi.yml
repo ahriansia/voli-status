@@ -1,0 +1,33 @@
+name: Comandi dalla dashboard
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: dati
+jobs:
+  comando:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[tracker]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node collector/command.js
+        env:
+          REPLY_FILE: ${{ runner.temp }}/reply.txt
+      - name: Salva e rispondi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/data
+          git diff --cached --quiet || { git commit -m 'Applica un comando dalla dashboard'; git pull --rebase; git push; }
+          gh issue comment "$N" --body-file "$RUNNER_TEMP/reply.txt"
+          gh issue close "$N"

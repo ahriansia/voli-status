@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Asia Flight Tracker 2027</title>
+<meta name="claude:search" content="Dashboard personale dei prezzi dei voli per un viaggio combinato in Corea del Sud e Giappone nell'autunno 2027. Confronta il costo totale di tre voli per itinerario, con storico, calendario dei prezzi, collegamenti alle ricerche e soglie modificabili. Flight price tracker, open jaw, multicity.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#151716,#f1f3f2);--mut:light-dark(#5c625f,#a5aca8);--line:light-dark(#dfe3e1,#2e3331);--soft:light-dark(#f4f6f5,#1a1d1c);--acc:light-dark(#151716,#f1f3f2);--acct:light-dark(#151716,#f1f3f2);--g:light-dark(#0a7a3c,#4fcf86);--r:light-dark(#c22f2b,#ff827a);--gf:#0a7a3c;--rf:#c22f2b;--disp:"Sofia Sans Condensed","Arial Narrow",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:32px}h2{font-size:34px;margin-bottom:6px}h3{font-size:23px}
+p{margin:0 0 12px;max-width:70ch}.mut{color:var(--mut)}.sm{font-size:14px}
+a{color:var(--acct)}button,.btn,input,select{font:inherit}
+button,.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;gap:6px}
+button,.btn,.card{transition:border-color .15s,background .15s}button:hover,.btn:hover{border-color:var(--ink)}@media(prefers-reduced-motion:reduce){*{transition:none!important}}[aria-pressed=true]{background:var(--ink);color:var(--bg)}.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input,select{min-height:44px;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input[type=checkbox]{width:20px;min-height:20px;height:20px;accent-color:var(--acc);margin:0;flex:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label{display:block;font-size:14px;font-weight:600}label>input,label>select{margin-top:4px;font-weight:400}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:500;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.hero .w{padding-block:20px 8px}.good{color:var(--g)}.bad{color:var(--r)}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.verd{font:800 clamp(34px,6vw,56px)/1 var(--disp);margin-top:22px}.big{font:800 clamp(64px,13vw,120px)/.95 var(--disp);font-variant-numeric:tabular-nums}
+.hsub{font-size:17px;max-width:62ch;margin:10px 0 0}
+#route{display:block;width:100%;height:190px;margin-top:10px}
+#route text{fill:var(--ink);font-family:"Instrument Sans",sans-serif;font-size:13px}#route .c{font:800 24px var(--disp)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:18px 16px;padding-block:22px}
+.stats b{display:block;font:800 30px/1.1 var(--disp);font-variant-numeric:tabular-nums}.stats span{font-size:14px;color:var(--mut)}
+nav{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto}nav a{flex:none;padding:12px 10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+#demo{background:var(--ink);color:var(--bg);font-weight:600}#demo .w{padding-block:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));margin-top:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card .pr{font:800 40px/1 var(--disp)}.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.tag.t0,.tag.t1{background:var(--gf);border-color:var(--gf);color:#fff}.tag.t2{border-color:var(--g);color:var(--g)}.tag.t4{border-color:var(--r);color:var(--r)}.tag.t5{background:var(--rf);border-color:var(--rf);color:#fff}.card details{border-top:1px solid var(--line)}.card details>summary{padding-block:10px 0}.sumleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.leg{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding-block:8px;border-top:1px solid var(--line);font-size:14px}.leg b{font-size:16px}
+.gnd{font-size:14px;color:var(--mut);padding-block:6px;border-top:1px dashed var(--line)}
+.empty{background:var(--soft);border-radius:12px;padding:22px;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:start;font-size:14px;color:var(--mut);font-weight:600}td,th{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.months{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));margin-top:14px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:8px}.cal i{font-style:normal;font-size:13px;color:var(--mut);text-align:center}
+.cal button{min-height:46px;padding:2px;flex-direction:column;justify-content:center;gap:0;border-radius:5px;font-size:13px;line-height:1.2;font-weight:500;border-color:transparent;background:var(--soft)}
+.cal button.pref{border-color:var(--mut)}.cal .c0,.cal .c1{background:var(--gf);color:#fff}.cal .c2{background:light-dark(#cdebd9,#16472c)}.cal .c4{background:light-dark(#f8d7d4,#562421)}.cal .c5{background:var(--rf);color:#fff}.cal .no{color:var(--mut);background:repeating-linear-gradient(135deg,var(--soft) 0 5px,var(--line) 5px 6px)}.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:12px}.key i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-3px;margin-right:6px}
+body.mini main,body.mini nav,body.mini #stats,body.mini footer{display:none}body.mini .hero .w{max-width:460px}body.mini #route{height:170px}body.mini .big{font-size:76px}.cal small{font-size:13px;font-weight:700}
+#chart{display:block;width:100%;height:280px;margin-top:10px;touch-action:pan-y}#chart text{fill:var(--mut);font-size:13px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#tip{min-height:24px;font-size:15px;font-weight:600}
+.fly{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-block:16px}
+.fly>div{background:var(--soft);border-radius:10px;padding:14px}
+details>summary{cursor:pointer;font-weight:600;padding-block:12px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);width:min(720px,calc(100vw - 24px));max-height:90vh;overflow:auto;padding:20px}dialog::backdrop{background:#0009}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0}legend{font:800 20px var(--disp);padding:0 8px 0 0}
+#msg{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;font-weight:600;z-index:20;max-width:92vw}#msg:empty{display:none}
+[hidden]{display:none!important}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-bottom:1px solid var(--line);padding-block:10px}.stack td{display:block;border:0;padding:2px 0}.stats{grid-template-columns:1fr 1fr}h2{font-size:30px}}
+</style></head><body>
+<header class="hero"><div class="w">
+<div class="top"><h1>Asia Flight Tracker 2027</h1><div class="row"><a class="btn" id="miniBtn" href="#widget">Versione widget</a><button id="reload">Rileggi i dati</button></div></div>
+<div id="best" aria-live="polite"><div class="verd">Carico i dati…</div></div>
+<svg id="route" role="img" aria-label="Itinerario"></svg></div></header>
+<div id="demo" hidden><div class="w"><span>Prezzi inventati, solo per mostrare come funziona la dashboard. Niente viene salvato.</span><button id="demoOff">Torna ai dati veri</button></div></div>
+<div class="w stats" id="stats"></div>
+<nav aria-label="Sezioni"><div class="w"><a href="#cerca">Cerca</a><a href="#offerte">Offerte</a><a href="#storico">Storico</a><a href="#calendario">Calendario</a><a href="#itinerari">Itinerari</a><a href="#avvisi">Avvisi</a><a href="#promo">Promozioni</a><a href="#fonti">Fonti</a><a href="#impostazioni">Impostazioni</a></div></nav>
+<main>
+<section id="cerca" style="border:0"><div class="w"><h2>Cerca un viaggio</h2><p class="mut">Scegli itinerario e date: i collegamenti aprono la ricerca già compilata. Se trovi un buon prezzo, segnalo qui e la dashboard lo confronta con gli altri.</p>
+<div class="grid" id="plan"></div><div id="planOut"></div></div></section>
+<section id="offerte"><div class="w"><h2>Offerte</h2><p class="mut">In ordine di costo ponderato: prezzo dei tre voli, più treni, trasferimenti e scomodità. Così un volo economico ma scomodo non finisce in cima.</p>
+<div class="row"><label class="chk"><input type="checkbox" id="onlyGood">Solo prezzi buoni</label><label class="chk"><input type="checkbox" id="onlySaved">Solo salvate</label><label class="chk"><input type="checkbox" id="onlyDirect">Solo intercontinentali diretti</label><label class="chk"><input type="checkbox" id="onlyPri">Solo itinerari A–E</label><button class="pri" id="addBtn">Segna un prezzo</button></div><div class="row"><button data-exp="csv">Scarica CSV</button><button data-exp="json">Scarica JSON</button></div>
+<div class="cards" id="cards"></div><button id="more" style="margin-top:14px" hidden>Mostra altre</button></div></section>
+<section id="storico"><div class="w"><h2>Storico dei prezzi</h2><p class="mut">Miglior totale a persona per i tre voli, a ogni rilevazione.</p>
+<div class="row seg" id="range"><button data-d="30">30 giorni</button><button data-d="90">90 giorni</button><button data-d="0">Tutto</button></div>
+<div id="tip" aria-live="polite"></div><svg id="chart" tabindex="0" role="img" aria-label="Grafico dello storico. Usa le frecce per scorrere le rilevazioni."></svg><div id="chartNo"></div>
+<details><summary>Vedi come tabella</summary><div id="histTab"></div></details></div></section>
+<section id="calendario"><div class="w"><h2>Calendario dei prezzi</h2><p class="mut">Miglior totale a persona per giorno di partenza. I giorni con il bordo sono il periodo preferito. Tocca un giorno per cercare da quella data.</p><div class="key"><span><i style="background:var(--gf)"></i>Eccezionale o ottimo</span><span><i class="k2" style="background:light-dark(#cdebd9,#16472c)"></i>Buono</span><span><i style="background:var(--soft);border:1px solid var(--line)"></i>Accettabile o senza prezzo</span><span><i style="background:light-dark(#f8d7d4,#562421)"></i>Caro</span><span><i style="background:var(--rf)"></i>Molto caro</span><span><i style="background:repeating-linear-gradient(135deg,var(--soft) 0 5px,var(--mut) 5px 6px)"></i>Prenotazioni non ancora aperte</span></div><div class="months" id="months"></div></div></section>
+<section id="itinerari"><div class="w"><h2>Itinerari seguiti</h2><p class="mut">Dentro Giappone e Corea ti sposti solo in treno: costi e tempi sono la tariffa di un adulto a tratta.</p><div id="itTab"></div><details id="altDet"><summary id="altSum"></summary><div id="altTab"></div></details><details><summary id="oneSum"></summary><div id="oneTab"></div></details></div></section>
+<section id="avvisi"><div class="w"><h2>Avvisi</h2><div id="alerts"></div></div></section>
+<section id="promo"><div class="w"><h2>Promozioni ed errori tariffari</h2><div id="promos"></div></div></section>
+<section id="fonti"><div class="w"><h2>Fonti</h2><p class="mut">Verificate il 29 dicembre 2026. Dove non esiste un accesso autorizzato c'è solo il collegamento alla ricerca manuale.</p><div id="src"></div></div></section>
+<section id="impostazioni"><div class="w"><h2>Impostazioni</h2><p class="mut">Le modifiche valgono subito su questo dispositivo. Per usarle anche nel controllo automatico, premi il pulsante in fondo.</p><form id="set"></form></div></section>
+</main>
+<footer class="w" style="padding-block:24px"><button id="demoBtn">Vedi con dati di esempio</button></footer>
+<dialog id="dlg"><form id="of" method="dialog"></form></dialog><div id="msg" role="status"></div>
+<script src="engine.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body></html>

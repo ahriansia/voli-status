@@ -1,0 +1,23 @@
+// Accesso alle fonti. Le chiavi arrivano solo da variabili d'ambiente e non finiscono mai nei messaggi d'errore.
+class SourceError extends Error{constructor(m,stop){super(m);this.stop=stop}}
+async function get(url,opt={},tries=2){let r;try{r=await fetch(url,{...opt,signal:AbortSignal.timeout(60000)})}catch(e){if(tries>1)return get(url,opt,tries-1);throw new SourceError('rete non raggiungibile o tempo scaduto')}
+ if(r.status>=500&&tries>1){await new Promise(s=>setTimeout(s,Number(process.env.RETRY_MS??3000)));return get(url,opt,tries-1)}
+ if([401,403].includes(r.status))throw new SourceError('chiave rifiutata (HTTP '+r.status+')',true);if(r.status===429)throw new SourceError('limite di richieste raggiunto',true);if(!r.ok)throw new SourceError('HTTP '+r.status);return r}
+const serp=async(p,key)=>{const u=new URL('https://serpapi.com/search.json');for(const k in p)u.searchParams.set(k,p[k]);u.searchParams.set('api_key',key);const j=await(await get(u)).json();if(j.error){if(/hasn't returned any results|no results/i.test(j.error))return{empty:true};throw new SourceError(String(j.error).replaceAll(key,'***').slice(0,160),/run out|limit/i.test(j.error))}return j};
+const base=c=>({currency:'EUR',hl:'it',gl:'it',adults:1,stops:[1,2,3][c.stops]});
+// https://serpapi.com/google-flights-calendar-api : una ricerca, tutte le date del periodo, solo andata
+async function serpCalendar(r,cfg,key,range){const j=await serp({engine:'google_flights_calendar',departure_id:r.from,arrival_id:r.to,type:2,date_range_start:range[0],date_range_end:range[1],...base(cfg)},key);
+ if(j.empty)return{};if(!Array.isArray(j.prices))throw new SourceError('formato calendario non riconosciuto');const d={};for(const p of j.prices){const n=typeof p.price==='number'?p.price:p.price?.value;if(/^\d{4}-\d\d-\d\d$/.test(p.outbound_date||'')&&n>0)d[p.outbound_date]=Math.min(d[p.outbound_date]??Infinity,n)}return d}
+// https://serpapi.com/google-flights-api : multitratta. La documentazione non precisa se il prezzo copre tutto il viaggio: l'offerta resta "da confermare".
+async function serpMulti(legs,cfg,key){const j=await serp({engine:'google_flights',type:3,multi_city_json:JSON.stringify(legs.map(l=>({departure_id:l.from,arrival_id:l.to,date:l.date}))),...base(cfg)},key);
+ const all=[...(j.best_flights||[]),...(j.other_flights||[])].filter(x=>x.price>0).sort((a,b)=>a.price-b.price),b=all[0];if(!b)return null;const f=b.flights||[];
+ return{kind:'multicity',origin:'controllo',total:b.price,self:false,bagFee:null,source:'SerpApi (Google Flights)',confirm:true,legs:legs.map((l,i)=>({...l,price:null,bag:null,airline:i?null:[...new Set(f.map(x=>x.airline))].filter(Boolean).join(', ')||null,stops:i||!f.length?null:f.length-1,dur:i?null:b.total_duration||null}))}}
+// https://support.travelpayouts.com/hc/en-us/articles/203956163 : prezzi in cache dalle ricerche degli utenti
+// grouped_prices restituisce il biglietto più economico per ogni giorno; prices_for_dates in sola andata ne dà uno solo.
+async function tpMonths(r,cfg,token,months){const out={};for(const m of months){const u=new URL('https://api.travelpayouts.com/aviasales/v3/grouped_prices');for(const[k,v]of Object.entries({origin:r.from,destination:r.to,departure_at:m,group_by:'departure_at',currency:'eur',market:'it',direct:cfg.stops===0?'true':'false'}))u.searchParams.set(k,v);
+  await new Promise(s=>setTimeout(s,Number(process.env.TP_DELAY_MS??120)));const j=await(await get(u,{headers:{'X-Access-Token':token}})).json();if(j.success===false||!j.data||typeof j.data!=='object')throw new SourceError('risposta non riconosciuta');
+  for(const x of Object.values(j.data)){if(!x||x.return_at||(x.currency&&String(x.currency).toLowerCase()!=='eur')||(x.origin_airport||r.from)!==r.from||(x.destination_airport||r.to)!==r.to||(x.transfers??0)>cfg.stops)continue;const k=String(x.departure_at||'').slice(0,10);if(!/^\d{4}-\d\d-\d\d$/.test(k)||!(x.price>0)||out[k]?.price<=x.price)continue;
+   out[k]={price:x.price,info:{s:x.transfers??null,a:String(x.airline||'').slice(0,3)||null,m:x.duration||null,l:/^\/search\/[\w-]+(\?[\w=&%.+~:-]*)?$/.test(x.link||'')?'https://www.aviasales.com'+x.link:null}}}}return out}
+const feed=async u=>(await get(u,{headers:{'User-Agent':'flight-tracker/1.0','Accept':'application/rss+xml, application/xml'}})).text();
+async function telegram(text){const{TELEGRAM_BOT_TOKEN:t,TELEGRAM_CHAT_ID:c}=process.env;if(!t||!c)return null;await get(`https://api.telegram.org/bot${t}/sendMessage`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:c,text,disable_web_page_preview:true})},1);return true}
+module.exports={serpCalendar,serpMulti,tpMonths,feed,telegram,SourceError};
