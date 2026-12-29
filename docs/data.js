@@ -1,7 +1,7 @@
 // Fonti: [nome, gruppo, stato, spiegazione, collegamento]
 const SRC=[
-['SerpApi (Google Flights)','api','scegli','Facoltativa, si può aggiungere dopo. 250 ricerche al mese gratis, poi 25 $ al mese. Una sola ricerca copre i prezzi di 92 giorni su una rotta. Legge Google senza un suo accordo: Google le ha fatto causa e l\'ha ritirata il 17/12/2026, ma può ripresentarla.','https://serpapi.com/google-flights-calendar-api'],
-['Travelpayouts (Aviasales)','api','scegli','Fonte scelta. API ufficiale: basta un account con token. Mostra solo prezzi cercati di recente da altri utenti, quindi può avere buchi, e solo voli singoli.','https://support.travelpayouts.com/hc/en-us/articles/203956163'],
+['SerpApi (Google Flights)','api','scegli','Pronta nel codice: si attiva aggiungendo una chiave. 250 ricerche al mese gratis, poi 25 $ al mese. Una sola ricerca copre i prezzi di 92 giorni su una rotta. Legge Google senza un suo accordo: Google le ha fatto causa e l\'ha ritirata il 17/12/2026, ma può ripresentarla.','https://serpapi.com/google-flights-calendar-api'],
+['Travelpayouts (Aviasales)','api','scegli','Pronta nel codice: si attiva aggiungendo un token. API ufficiale. Mostra solo prezzi cercati di recente da altri utenti, quindi può avere buchi, e solo voli singoli.','https://support.travelpayouts.com/hc/en-us/articles/203956163'],
 ['Duffel','api','esclusa','API ufficiale per chi vende voli: 3 $ a ordine, 0,005 $ per ricerca oltre quota. Il contratto è per uso professionale e limita chi cerca senza prenotare.','https://duffel.com/pricing'],
 ['Amadeus Self-Service','api','chiusa','Portale chiuso il 17 luglio 2026. Resta solo la versione per aziende.','https://www.phocuswire.com/amadeus-shut-down-self-service-apis-portal-developers'],
 ['Skyscanner Partners','api','esclusa','Solo aziende con oltre 100.000 visite al mese.','https://skyscannerpartnersupport.zendesk.com/hc/en-us/articles/10881149122717-What-is-the-acceptance-criteria-for-the-Travel-API'],
@@ -13,6 +13,7 @@ const SRC=[
 ['Trip.com','cmp','manuale','Nessun accesso aperto ai prezzi trovato.','https://it.trip.com/flights/'],
 ['ITA Matrix','cmp','manuale','Nessuna API pubblica trovata. Utile per cercare multitratta.','https://matrix.itasoftware.com/'],
 ['Jetcost','cmp','manuale','Nessun accesso aperto trovato.','https://www.jetcost.it/'],
+['Siti di Korean Air e ITA Airways','cmp','rif','Tariffe "a partire da" lette ogni lunedì, come riferimento. Non mostrano i prezzi per le tue date.','https://www.koreanair.com/flights/it-it/flights-from-italy'],
 ['Fly4free','promo','rss','Feed RSS pubblico.','https://www.fly4free.com/feed/'],
 ['Travel-Dealz','promo','rss','Feed RSS pubblico.','https://travel-dealz.com/feed'],
 ['Secret Flying','promo','manuale','Avvisi email per città solo a pagamento. Nessun feed indicato nelle FAQ.','https://www.secretflying.com/'],

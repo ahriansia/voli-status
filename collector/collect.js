@@ -22,11 +22,12 @@ async function run({now=new Date().toISOString(),force=false,log=console.log}={}
  let found=[];for(const[N,u]of[['Fly4free','https://www.fly4free.com/feed/'],['Travel-Dealz','https://travel-dealz.com/feed']]){try{const it=L.rss(await S.feed(u),N);found.push(...L.newPromos(it,[...promos,...found],now));mark(N,true,it.length+' articoli letti')}catch(e){mark(N,false,e.message)}}
  promos.push(...found);offers=L.clean(offers,now);
  const fresh=[...offers.filter(o=>E.allowed(o,cfg)),...E.combine(fares,cfg)].map(o=>E.assess(o,cfg,today)).filter(o=>!o.old).sort((a,b)=>a.price-b.price),best=fresh[0]||null;
- const past=hist.filter(h=>h.at.slice(0,10)!==today);
- const alerts=L.dedupe(L.collapse([...L.priceAlerts(best,past,cfg),...found.map(L.promoAlert),...L.openAlerts(before,fares,cfg),...L.firstAlerts(before,fares)]),alog,now);alog.push(...alerts);
- if(best){const by={};for(const o of fresh)if(o.it&&!(by[o.it.id]<=o.price))by[o.it.id]=Math.round(o.price);past.push({at:now,best:Math.round(best.price),source:best.source,by});}
+ const keepToday=!(sk||tk),past=hist.filter(h=>keepToday||h.at.slice(0,10)!==today);
+ const alerts=L.dedupe(L.collapse([...L.priceAlerts(best,past.filter(h=>h.at!==best?.foundAt),cfg),...found.map(L.promoAlert),...L.openAlerts(before,fares,cfg),...L.firstAlerts(before,fares)]),alog,now);alog.push(...alerts);
+ if(best&&(best.origin!=='manuale'||best.foundAt.slice(0,10)===today)&&!(keepToday&&past.some(h=>h.at.slice(0,10)===today))){const by={};for(const o of fresh)if(o.it&&!(by[o.it.id]<=o.price))by[o.it.id]=Math.round(o.price);past.push({at:now,best:Math.round(best.price),source:best.source,by});}
  for(const a of alog.filter(a=>a.sent===false&&Date.parse(now)-Date.parse(a.at)<3*864e5)){try{const r=await S.telegram((a.prio==='alta'?'🔴 ':'')+a.text);if(r===null){a.sent=null;continue}a.sent=true;mark('Telegram',true)}catch(e){mark('Telegram',false,e.message);break}}
  Object.assign(status,{checkedAt:now,best:best?{price:Math.round(best.price),t:best.t}:null,configured:{serpapi:!!sk,travelpayouts:!!tk,telegram:!!(process.env.TELEGRAM_BOT_TOKEN&&process.env.TELEGRAM_CHAT_ID)}});
+ const ref=process.env.REF_FILE||path.join(__dirname,'../voli-status.json');if(fs.existsSync(ref))try{wr('riferimento',JSON.parse(fs.readFileSync(ref,'utf8')))}catch{log('ERR voli-status.json non leggibile')}
  wr('config',cfg);wr('fares',fares);wr('offers',offers);wr('history',past);wr('promos',promos.slice(-100));wr('alerts',alog.slice(-200));wr('watch',watch);wr('status',status);
  log('Miglior totale:',best?best.price+' €':'nessuno','| nuovi avvisi:',alerts.length);return{best,alerts,status}}
 module.exports={run,rd,wr,DIR};

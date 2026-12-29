@@ -13,8 +13,8 @@ Tiene d'occhio il costo totale di tre voli: Italia → Corea o Giappone, il volo
 ## Installazione
 
 1. **Pages:** Settings → Pages → Deploy from a branch → `main`, cartella `/docs`.
-2. **Fonte dei prezzi:** Settings → Secrets and variables → Actions → New repository secret. Senza, funzionano solo promozioni e prezzi segnati a mano.
-   - `TRAVELPAYOUTS_TOKEN`: token di app.travelpayouts.com/profile/api-token (fonte scelta)
+2. **Fonte dei prezzi:** Settings → Secrets and variables → Actions → New repository secret. Facoltativo: al momento nessuna è attiva e il tracker usa promozioni e prezzi segnati a mano.
+   - `TRAVELPAYOUTS_TOKEN`: token di app.travelpayouts.com/profile/api-token
    - `SERPAPI_KEY`: chiave di serpapi.com, facoltativa: aggiunge tutte le date e il prezzo del biglietto unico
 3. **Telegram (facoltativo):** crea un bot con @BotFather, scrivigli un messaggio e salva `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`.
 4. **Primo controllo:** Actions → Raccolta prezzi → Run workflow.
@@ -37,7 +37,7 @@ GitHub Actions e Pages su repository pubblico, Telegram e il piano gratuito di S
 - Travelpayouts dà prezzi in cache dalle ricerche di altri utenti: date mancanti e nessun multitratta. Vanno confermati sul sito.
 - Con SerpApi le rotte si aggiornano a turno, per restare nella quota.
 - Il prezzo multitratta di SerpApi è segnato "da confermare": la documentazione non dice se copre tutto il viaggio.
-- I prezzi segnati a mano e le offerte salvate restano sul dispositivo.
+- I prezzi segnati a mano restano sul dispositivo finché non premi "Salva per sempre".
 - GitHub può ritardare l'avvio programmato.
 
 ## Sviluppo
