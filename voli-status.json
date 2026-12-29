@@ -48,5 +48,25 @@
       "variazione": null,
       "valuta": "EUR"
     }
-  ]
+  ],
+  "viaggio": {
+    "andata": {
+      "da": "FCO",
+      "a": "ICN",
+      "compagnia": null,
+      "data": null,
+      "numeroVolo": null,
+      "prezzo": null
+    },
+    "ritorno": {
+      "da": "HND",
+      "a": "FCO",
+      "compagnia": null,
+      "data": null,
+      "numeroVolo": null,
+      "prezzo": null
+    },
+    "totale": null,
+    "valuta": "EUR"
+  }
 }
