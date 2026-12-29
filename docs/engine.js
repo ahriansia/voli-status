@@ -6,7 +6,7 @@ const KR=['SEL','PUS'],JP=['TYO','OSA','SDJ','HIJ','FUK'];
 // Treni: [euro, ore]. Cambi BCE del 28/12/2026: 173,58 yen e 1430 won per euro.
 const RAIL={'OSA-TYO':[84,2.5],'SDJ-TYO':[66,1.5],'HIJ-TYO':[113,4],'HIJ-OSA':[61,1.5],'FUK-OSA':[91,2.5],'FUK-HIJ':[55,1.1],'FUK-TYO':[137,5],'OSA-SDJ':[149,4.5],'PUS-SEL':[38,2.7]};
 const rail=(a,b)=>a===b?[0,0]:RAIL[[a,b].sort().join('-')]||null;
-const DEF={pax:2,bag:false,stops:1,layover:3,eff:10,budget:800,tiers:[600,700,800,900,1100],from:'2027-10-01',to:'2027-12-31',prefFrom:'2027-10-20',prefTo:'2027-11-15',
+const DEF={pax:2,bag:false,stops:1,layover:3,maxDur:20,eff:10,budget:800,tiers:[600,700,800,900,1100],from:'2027-10-01',to:'2027-12-31',prefFrom:'2027-10-20',prefTo:'2027-11-15',
 airports:Object.fromEntries(Object.keys(AIR).map(k=>[k,true])),access:{FCO:0,MXP:40,BLQ:0,FLR:0,PSA:0,VCE:35},
 w:{hour:8,stop:20,self:60,day:40,fav:30},alerts:{tier:2,drop:15},everyDays:1};
 const TN=['Eccezionale','Ottimo','Buono','Accettabile','Caro','Molto caro'];
@@ -28,7 +28,10 @@ const itName=i=>'Italia → '+i.g.map(x=>CITY[x]).filter((x,k,a)=>k===0||x!==a[k
 // Aeroporti ammessi per gruppo; Gimpo solo per i voli regionali
 const ports=(g,cfg,inter)=>Object.keys(AIR).filter(a=>AIR[a][1]===g&&cfg.airports[a]&&!(inter&&a==='GMP'));
 // Scalo massimo in ore (0 = nessun limite). Senza durata nota non si indovina: il volo resta "da verificare"
-const layOf=(l,cfg)=>!cfg.layover||l.stops===0?'ok':l.lay==null?'check':l.lay<=cfg.layover*60?'ok':'long';
+// Stima: se lo scalo non è noto, un volo da o per l'Italia oltre maxDur ore in tutto (0 = nessun limite) è trattato come scalo troppo lungo
+const tooLong=(l,cfg)=>!!cfg.maxDur&&l.stops!==0&&l.lay==null&&l.dur>cfg.maxDur*60&&(grp(l.from)==='IT')!==(grp(l.to)==='IT');
+const dayLeg=(f,d)=>{const i=f.info?.[d]||{};return{from:f.from,to:f.to,stops:i.s,lay:i.lay,dur:i.m}};
+const layOf=(l,cfg)=>tooLong(l,cfg)?'long':!cfg.layover||l.stops===0?'ok':l.lay==null?'check':l.lay<=cfg.layover*60?'ok':'long';
 const tier=(p,t)=>{const i=t.findIndex(x=>p<x);return i<0?t.length:i};
 function assess(o,cfg,today){const L=o.legs,it=itOf(L),w=cfg.w;let bagKnown=true,bag=0;
  if(cfg.bag&&!L.every(l=>l.bag===true)){if(typeof o.bagFee==='number')bag=o.bagFee;else bagKnown=false}
@@ -42,7 +45,7 @@ const allowed=(o,cfg)=>o.legs.every(l=>layOf(l,cfg)!=='long')&&o.legs.every(l=>c
 // Biglietti separati: unisce le tariffe di sola andata per data. fares: {'FCO-ICN':{from,to,stops,days:{data:prezzo},source,checkedAt}}
 function combine(fares,cfg){const F=Object.values(fares).filter(f=>cfg.airports[f.from]&&cfg.airports[f.to]);if(!F.length)return[];
  const memo={},IT=['IT'];const leg=(ga,gb,date,inter)=>{const k=ga+gb+date;if(k in memo)return memo[k];let b=null;
-  for(const f of F){if(grp(f.from)!==ga||grp(f.to)!==gb)continue;if(inter&&((f.stops??1)>cfg.stops||f.from==='GMP'||f.to==='GMP'))continue;const p=f.days&&f.days[date];if(typeof p!=='number'||(inter&&(f.info?.[date]?.s??0)>cfg.stops)||layOf({stops:f.info?.[date]?.s,lay:f.info?.[date]?.lay},cfg)==='long')continue;
+  for(const f of F){if(grp(f.from)!==ga||grp(f.to)!==gb)continue;if(inter&&((f.stops??1)>cfg.stops||f.from==='GMP'||f.to==='GMP'))continue;const p=f.days&&f.days[date];if(typeof p!=='number'||(inter&&(f.info?.[date]?.s??0)>cfg.stops)||layOf(dayLeg(f,date),cfg)==='long')continue;
    const c=p+(ga==='IT'?cfg.access[f.from]||0:0)+(gb==='IT'?cfg.access[f.to]||0:0);if(!b||c<b.c)b={c,p,f}}return memo[k]=b};
  const out={};for(let D=cfg.from;D<=cfg.to;D=addD(D,1))for(const it of ITIN){const g=it.g,a=leg('IT',g[0],D,1);if(!a)continue;
   for(const e of[-2,-1,0,1,2,3].map(x=>cfg.eff+x)){const R=addD(D,e+1);if(R>cfg.to)continue;const c=leg(g[3],'IT',R,1);if(!c)continue;
@@ -57,4 +60,4 @@ function changes(h,now){if(!h.length)return{};const last=h[h.length-1],f=n=>{con
 // Oltre questo anticipo molte compagnie non vendono ancora (ITA circa 331 giorni)
 const OPEN_DAYS=331;
 const notOpen=(date,today,fares)=>{if(dif(today,date)<=OPEN_DAYS)return false;return!Object.values(fares||{}).some(f=>f.days&&f.days[date]!=null)};
-if(typeof module!=='undefined')module.exports={layOf,ITIN,DEF,AIR,assess,combine,allowed,itOf,itName,suggest,changes,merge,addD,dif,tier,rail,ports,PRI,TN,itById,grp,notOpen,OPEN_DAYS};
+if(typeof module!=='undefined')module.exports={layOf,tooLong,dayLeg,ITIN,DEF,AIR,assess,combine,allowed,itOf,itName,suggest,changes,merge,addD,dif,tier,rail,ports,PRI,TN,itById,grp,notOpen,OPEN_DAYS};

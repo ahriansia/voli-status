@@ -33,7 +33,7 @@ GitHub Actions e Pages su repository pubblico, Telegram e il piano gratuito di S
 
 ## Limiti noti
 
-- Gli scali devono durare al massimo 3 ore (modificabile). Travelpayouts non indica la durata dello scalo: quei voli restano nella lista come "da verificare".
+- Gli scali devono durare al massimo 3 ore (modificabile). Travelpayouts non indica la durata dello scalo: quei voli restano "da verificare", ma quelli da e per l'Italia oltre 20 ore in tutto sono esclusi. È una stima, modificabile in Impostazioni.
 - Il repository e la pagina sono pubblici: mai dati personali.
 - Travelpayouts dà prezzi in cache dalle ricerche di altri utenti: date mancanti e nessun multitratta. Vanno confermati sul sito.
 - Con SerpApi le rotte si aggiornano a turno, per restare nella quota.
