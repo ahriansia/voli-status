@@ -2,6 +2,8 @@
  "pax": 2,
  "bag": false,
  "stops": 1,
+ "layover": 3,
+ "maxDur": 20,
  "eff": 10,
  "budget": 800,
  "tiers": [

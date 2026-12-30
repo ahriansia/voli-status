@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "key": "promo:https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/",
+  "type": "promo",
+  "prio": "media",
+  "title": "Offerta",
+  "text": "Offerta: Cheap full-service flights from many European cities to South Korea from €449 (Fly4free) https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/",
+  "at": "2026-12-30T08:52:41.484Z",
+  "sent": null
+ },
+ {
+  "key": "primi:MXP-HND:2027-11",
+  "type": "disponibilità",
+  "prio": "bassa",
+  "title": "Primi prezzi",
+  "text": "Primi prezzi visti per MXP → HND, 11/2027.",
+  "at": "2026-12-30T08:52:41.484Z",
+  "sent": null
+ }
+]
