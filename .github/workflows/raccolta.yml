@@ -2,6 +2,9 @@ name: Raccolta prezzi
 on:
   schedule:
     - cron: '23 5 * * *' # ogni giorno, 6:23 ora solare italiana (7:23 ora legale)
+    # Riserve: GitHub può saltare un orario. Se il controllo di oggi c'è già, il raccoglitore si ferma subito
+    - cron: '53 8 * * *'
+    - cron: '23 13 * * *'
   workflow_dispatch:
 permissions:
   contents: write
