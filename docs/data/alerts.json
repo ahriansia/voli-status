@@ -16,5 +16,14 @@
   "text": "Primi prezzi visti per MXP → HND, 11/2027.",
   "at": "2026-12-30T08:52:41.484Z",
   "sent": null
+ },
+ {
+  "key": "primi:FUK-ICN:2027-10",
+  "type": "disponibilità",
+  "prio": "bassa",
+  "title": "Primi prezzi",
+  "text": "Primi prezzi visti per FUK → ICN, 10/2027.",
+  "at": "2026-12-31T09:31:06.209Z",
+  "sent": null
  }
 ]
