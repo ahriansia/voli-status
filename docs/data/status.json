@@ -3,20 +3,20 @@
   "Fly4free": {
    "ok": true,
    "note": "50 articoli letti",
-   "checkedAt": "2026-12-31T09:31:06.209Z"
+   "checkedAt": "2027-01-01T02:54:25.207Z"
   },
   "Travel-Dealz": {
    "ok": true,
    "note": "20 articoli letti",
-   "checkedAt": "2026-12-31T09:31:06.209Z"
+   "checkedAt": "2027-01-01T02:54:25.207Z"
   },
   "Travelpayouts (Aviasales)": {
    "ok": true,
-   "note": "189 prezzi trovati",
-   "checkedAt": "2026-12-31T09:31:06.209Z"
+   "note": "180 prezzi trovati",
+   "checkedAt": "2027-01-01T02:54:25.207Z"
   }
  },
- "checkedAt": "2026-12-31T09:31:06.209Z",
+ "checkedAt": "2027-01-01T02:54:25.207Z",
  "best": null,
  "configured": {
   "serpapi": false,
