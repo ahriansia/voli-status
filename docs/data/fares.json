@@ -5,7 +5,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -16,7 +16,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -27,17 +27,17 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
-   "2027-10-28": 421,
+   "2027-10-28": 425,
    "2027-11-20": 417
   },
   "info": {
    "2027-10-28": {
     "s": 1,
     "a": "EY",
-    "m": 1360,
-    "l": "https://www.aviasales.com/search/MXP2810ICN1?t=EY18247404001824847200001360MXPAUHICN_dc4c99aa35fae8a08a75e3e6f804229e_36784&search_date=29122026&expected_price_uuid=01a2c184-2e78-8030-a778-36d5a10be587&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j8VwUe0eZx4rkKB5tIkRUA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=421"
+    "m": 965,
+    "l": "https://www.aviasales.com/search/MXP2810ICN1?t=EY18247641001824847200000965MXPAUHICN_00897cec31229425c3bbb97aeab4fa54_37614&search_date=01012027&expected_price_uuid=01a2d135-818f-8030-68d5-2795a4245fa4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KFXu1ZM1yyEyffAPsw3RUA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=425"
    },
    "2027-11-20": {
     "s": 1,
@@ -47,8 +47,8 @@
    }
   },
   "seen": {
-   "2027-10-28": "2027-01-01T02:54:25.207Z",
-   "2027-11-20": "2027-01-01T02:54:25.207Z"
+   "2027-10-28": "2027-01-01T17:36:31.308Z",
+   "2027-11-20": "2027-01-01T17:36:31.308Z"
   }
  },
  "KIX-MXP|travelpayouts": {
@@ -57,7 +57,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-18": 404
   },
@@ -79,7 +79,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-15": 473
   },
@@ -88,11 +88,11 @@
     "s": 1,
     "a": "CA",
     "m": 1020,
-    "l": "https://www.aviasales.com/search/HND1510FCO1?t=CA18235890001823625000001020HNDPEKFCO_060c0aef10b2afa977302a27544a7748_41866&search_date=31122026&expected_price_uuid=01a2ce6f-46df-8031-23d7-215d2954e068&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=PWWACrPFK9ZjsIJQDmBoLQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=473"
+    "l": "https://www.aviasales.com/search/HND1510FCO1?t=CA18235890001823625000001020HNDPEKFCO_060c0aef10b2afa977302a27544a7748_41866&search_date=01012027&expected_price_uuid=01a2cfd1-d947-8030-68a5-3b256f8efb43&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=PWWACrPFK9ZjsIJQDmBoLQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=473"
    }
   },
   "seen": {
-   "2027-10-15": "2027-01-01T02:54:25.207Z"
+   "2027-10-15": "2027-01-01T17:36:31.308Z"
   }
  },
  "NRT-FCO|travelpayouts": {
@@ -101,7 +101,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -112,7 +112,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-15": 475
   },
@@ -134,7 +134,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-15": 474
   },
@@ -156,7 +156,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-07": 615
   },
@@ -178,7 +178,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -189,7 +189,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -200,19 +200,12 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
-   "2027-12-17": 735,
    "2027-11-05": 555,
    "2027-11-16": 534
   },
   "info": {
-   "2027-12-17": {
-    "s": 1,
-    "a": "TG",
-    "m": 2030,
-    "l": "https://www.aviasales.com/search/MXP1712HND1?t=TG18290487001829199300002030MXPBKKHND_dc763a10be24b48cf95b222aea61ea26_64943&search_date=22122026&expected_price_uuid=01a29e1b-f887-8031-6650-847a49e6d3cf&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TyJDjhEBBloiQNSStOPnag&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=735"
-   },
    "2027-11-05": {
     "s": 1,
     "a": "TK",
@@ -227,9 +220,8 @@
    }
   },
   "seen": {
-   "2027-12-17": "2026-12-29T09:14:42.310Z",
-   "2027-11-05": "2027-01-01T02:54:25.207Z",
-   "2027-11-16": "2027-01-01T02:54:25.207Z"
+   "2027-11-05": "2027-01-01T17:36:31.308Z",
+   "2027-11-16": "2027-01-01T17:36:31.308Z"
   }
  },
  "MXP-NRT|travelpayouts": {
@@ -238,21 +230,10 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
-  "days": {
-   "2027-12-17": 735
-  },
-  "info": {
-   "2027-12-17": {
-    "s": 1,
-    "a": "TG",
-    "m": 1995,
-    "l": "https://www.aviasales.com/search/MXP1712NRT1?t=TG18290487001829197200001995MXPBKKNRT_93de95318aeb094536159b0ebd9520cd_64943&search_date=22122026&expected_price_uuid=01a29e1b-f887-8031-6650-847a49e6d3cf&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=5dCSooWlmENLeSKsEVSeWw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=735"
-   }
-  },
-  "seen": {
-   "2027-12-17": "2026-12-29T09:14:42.310Z"
-  }
+  "checkedAt": "2027-01-01T17:36:31.308Z",
+  "days": {},
+  "info": {},
+  "seen": {}
  },
  "ICN-MXP|travelpayouts": {
   "from": "ICN",
@@ -260,7 +241,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -271,7 +252,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -282,7 +263,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -293,7 +274,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -304,7 +285,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -315,7 +296,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -326,7 +307,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -337,7 +318,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -348,7 +329,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -359,7 +340,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -370,7 +351,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -381,7 +362,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -392,7 +373,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -403,7 +384,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -414,7 +395,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -425,7 +406,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -436,7 +417,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -447,7 +428,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -458,7 +439,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -469,7 +450,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-08": 257,
    "2027-10-09": 233,
@@ -503,10 +484,10 @@
    }
   },
   "seen": {
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z"
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z"
   }
  },
  "ICN-KIX|travelpayouts": {
@@ -515,11 +496,11 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 138,
    "2027-10-07": 88,
-   "2027-10-08": 156,
+   "2027-10-08": 139,
    "2027-10-09": 149,
    "2027-10-10": 131,
    "2027-10-11": 132,
@@ -531,7 +512,18 @@
    "2027-12-08": 172,
    "2027-12-09": 190,
    "2027-12-14": 173,
-   "2027-11-13": 190
+   "2027-11-13": 190,
+   "2027-10-02": 148,
+   "2027-10-13": 63,
+   "2027-10-14": 80,
+   "2027-10-16": 99,
+   "2027-10-20": 63,
+   "2027-10-22": 98,
+   "2027-10-26": 63,
+   "2027-10-29": 81,
+   "2027-10-30": 99,
+   "2027-10-31": 158,
+   "2027-11-22": 207
   },
   "info": {
    "2027-10-01": {
@@ -548,9 +540,9 @@
    },
    "2027-10-08": {
     "s": 0,
-    "a": "MM",
-    "m": 110,
-    "l": "https://www.aviasales.com/search/ICN0810KIX1?t=MM18230289001823035500000110ICNKIX_f5bb8df0b3cc0a58e6497742a08c37dd_13573&search_date=30122026&expected_price_uuid=01a2c720-972a-8030-aed1-3a5b11088f8a&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6chhfeDwybnnWPdgLoz5tg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=156"
+    "a": "ZE",
+    "m": 115,
+    "l": "https://www.aviasales.com/search/ICN0810KIX1?t=ZE18229869001822993800000115ICNKIX_1ca95c173b9305f44d81a7f005d73f07_12257&search_date=01012027&expected_price_uuid=01a2d1fb-bea2-8031-6210-cc9096ad076c&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Xbxx_e3v1fX_XlQJ3p4Tug&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=139"
    },
    "2027-10-09": {
     "s": 0,
@@ -623,24 +615,101 @@
     "a": "KE",
     "m": 105,
     "l": "https://www.aviasales.com/search/ICN1311KIX1?t=KE18261393001826145600000105ICNKIX_426abfc08774db57218037c4e71619c5_16735&search_date=30122026&expected_price_uuid=01a2c80d-a8cd-8030-63db-61079ecfa9a0&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=yR7pUzeNcw8hUNGA3rD9Cw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=190"
+   },
+   "2027-10-02": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN0210KIX1?t=MM18225105001822517100000110ICNKIX_49e0d0dd9e171d2657938840378da47f_13097&search_date=01012027&expected_price_uuid=01a2d0fe-cd95-8030-2bdf-87e0a4303a7e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6chhfeDwybnnWPdgLoz5tg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=148"
+   },
+   "2027-10-13": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN1310KIX1?t=MM18234228001823429400000110ICNKIX_0660d53b70a3bea826a3b3c035772322_5531&search_date=01012027&expected_price_uuid=01a2d0fe-c8e1-8030-ac26-1283f2f1c004&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=63"
+   },
+   "2027-10-14": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN1410KIX1?t=MM18235092001823515800000110ICNKIX_526d3a5be574a54251b104bbdc5d4b07_7075&search_date=01012027&expected_price_uuid=01a2d0fe-d2fd-8031-2b12-63516fb3adf4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=80"
+   },
+   "2027-10-16": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN1610KIX1?t=MM18236820001823688600000110ICNKIX_c3738f5649b6353cd5cb679f794bf6d9_8742&search_date=01012027&expected_price_uuid=01a2d0fe-d183-8030-af8e-5764389bfe55&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+   },
+   "2027-10-20": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN2010KIX1?t=MM18240276001824034200000110ICNKIX_750f0d68f5466c9b22a7c9bdae20213e_5531&search_date=01012027&expected_price_uuid=01a2d0fe-c8df-8030-aa00-2398b1c4b29b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=63"
+   },
+   "2027-10-22": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN2210KIX1?t=MM18242004001824207000000110ICNKIX_aa22ee7b4abd6bd8fdd2059b8d84b945_8686&search_date=01012027&expected_price_uuid=01a2d0eb-ceb6-8030-a5e7-a8b8adbc16f0&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=98"
+   },
+   "2027-10-26": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN2610KIX1?t=MM18245460001824552600000110ICNKIX_448e976e18d88e61defa831b27b8e002_5531&search_date=01012027&expected_price_uuid=01a2d0fe-bdc8-8030-e888-253e4920fdcb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=63"
+   },
+   "2027-10-29": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN2910KIX1?t=MM18248208001824827400000110ICNKIX_e1e56c92755c012bc104b9dcab7985a3_7136&search_date=01012027&expected_price_uuid=01a2d0fe-bb55-8030-adc5-43286ce75578&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=49O70q9RfHCYPprH9peqNg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=81"
+   },
+   "2027-10-30": {
+    "s": 0,
+    "a": "MM",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/ICN3010KIX1?t=MM18248916001824898200000110ICNKIX_512a034542e9273ec3d508073a779aa7_8742&search_date=01012027&expected_price_uuid=01a2d0fe-bd9d-8030-2515-efa90a0f186a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+   },
+   "2027-10-31": {
+    "s": 0,
+    "a": "KE",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/ICN3110KIX1?t=KE18250161001825022400000105ICNKIX_eb1266c3923d70ddfc2ba61ea2976706_13961&search_date=01012027&expected_price_uuid=01a2d0fe-d580-8030-2ba7-0dc17a7b6616&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=yR7pUzeNcw8hUNGA3rD9Cw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=158"
+   },
+   "2027-11-22": {
+    "s": 0,
+    "a": "KE",
+    "m": 115,
+    "l": "https://www.aviasales.com/search/ICN2211KIX1?t=KE18268734001826880300000115ICNKIX_ea76a4591bbfe78499e61eb4ab99cde5_18336&search_date=01012027&expected_price_uuid=01a2d0a8-53b7-8031-2485-8bc633f3ad1b&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ff9zfcceB2zxXB_3SbZIuQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=207"
    }
   },
   "seen": {
-   "2027-10-01": "2027-01-01T02:54:25.207Z",
-   "2027-10-07": "2027-01-01T02:54:25.207Z",
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
-   "2027-10-19": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
+   "2027-10-07": "2027-01-01T17:36:31.308Z",
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
+   "2027-10-19": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
    "2027-10-25": "2026-12-31T09:31:06.209Z",
-   "2027-11-27": "2027-01-01T02:54:25.207Z",
-   "2027-11-30": "2027-01-01T02:54:25.207Z",
-   "2027-12-08": "2027-01-01T02:54:25.207Z",
-   "2027-12-09": "2027-01-01T02:54:25.207Z",
-   "2027-12-14": "2027-01-01T02:54:25.207Z",
-   "2027-11-13": "2027-01-01T02:54:25.207Z"
+   "2027-11-27": "2027-01-01T17:36:31.308Z",
+   "2027-11-30": "2027-01-01T17:36:31.308Z",
+   "2027-12-08": "2027-01-01T17:36:31.308Z",
+   "2027-12-09": "2027-01-01T17:36:31.308Z",
+   "2027-12-14": "2027-01-01T17:36:31.308Z",
+   "2027-11-13": "2027-01-01T17:36:31.308Z",
+   "2027-10-02": "2027-01-01T17:36:31.308Z",
+   "2027-10-13": "2027-01-01T17:36:31.308Z",
+   "2027-10-14": "2027-01-01T17:36:31.308Z",
+   "2027-10-16": "2027-01-01T17:36:31.308Z",
+   "2027-10-20": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z",
+   "2027-10-26": "2027-01-01T17:36:31.308Z",
+   "2027-10-29": "2027-01-01T17:36:31.308Z",
+   "2027-10-30": "2027-01-01T17:36:31.308Z",
+   "2027-10-31": "2027-01-01T17:36:31.308Z",
+   "2027-11-22": "2027-01-01T17:36:31.308Z"
   }
  },
  "ICN-HIJ|travelpayouts": {
@@ -649,7 +718,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-08": 202,
    "2027-10-09": 194,
@@ -690,11 +759,11 @@
    }
   },
   "seen": {
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
-   "2027-10-05": "2027-01-01T02:54:25.207Z"
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z"
   }
  },
  "KIX-ICN|travelpayouts": {
@@ -703,11 +772,11 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-08": 107,
-   "2027-10-24": 93,
-   "2027-12-01": 194
+   "2027-10-24": 91,
+   "2027-12-01": 196
   },
   "info": {
    "2027-10-08": {
@@ -720,19 +789,19 @@
     "s": 0,
     "a": "MM",
     "m": 115,
-    "l": "https://www.aviasales.com/search/KIX2410ICN1?t=MM18243783001824385200000115KIXICN_6e95ad3d08283407bb132deb9e804665_8209&search_date=30122026&expected_price_uuid=01a2c73d-b423-8040-6b73-6d126850771c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3y7WvYqkWx1tfeUOv2-YLQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=93"
+    "l": "https://www.aviasales.com/search/KIX2410ICN1?t=MM18243783001824385200000115KIXICN_6e95ad3d08283407bb132deb9e804665_8052&search_date=01012027&expected_price_uuid=01a2d251-3656-8040-66e1-ee05c99909be&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3y7WvYqkWx1tfeUOv2-YLQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=91"
    },
    "2027-12-01": {
     "s": 0,
     "a": "KE",
     "m": 110,
-    "l": "https://www.aviasales.com/search/KIX0112ICN1?t=KE18276273001827633900000110KIXICN_c42e5fb6f6318b240f2fc64d608add4f_17154&search_date=30122026&expected_price_uuid=01a2c79e-c7ff-8040-2bc6-510e2cb27ffc&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=igzMJv7l7fD3isvhtUkktw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=194"
+    "l": "https://www.aviasales.com/search/KIX0112ICN1?t=KE18276273001827633900000110KIXICN_c42e5fb6f6318b240f2fc64d608add4f_17326&search_date=01012027&expected_price_uuid=01a2d24c-8807-8040-2e69-446e4d969126&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=igzMJv7l7fD3isvhtUkktw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=196"
    }
   },
   "seen": {
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
-   "2027-12-01": "2027-01-01T02:54:25.207Z"
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
+   "2027-12-01": "2027-01-01T17:36:31.308Z"
   }
  },
  "HND-ICN|travelpayouts": {
@@ -741,7 +810,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 221,
    "2027-10-02": 224,
@@ -750,15 +819,11 @@
    "2027-10-12": 160,
    "2027-10-15": 190,
    "2027-10-19": 117,
-   "2027-10-24": 144,
-   "2027-10-25": 144,
    "2027-10-26": 132,
    "2027-11-10": 242,
-   "2027-11-11": 257,
    "2027-11-14": 254,
    "2027-11-15": 254,
-   "2027-11-25": 257,
-   "2027-10-28": 152
+   "2027-10-28": 145
   },
   "info": {
    "2027-10-01": {
@@ -803,18 +868,6 @@
     "m": 150,
     "l": "https://www.aviasales.com/search/HND1910ICN1?t=MM18239118001823920800000150HNDICN_8f966bf75386afbfcde04a7db1b2bce1_10200&search_date=30122026&expected_price_uuid=01a2c47e-c937-8030-6126-20df75346dce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=trGPtITTuo_dEA5jeN3LAA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=117"
    },
-   "2027-10-24": {
-    "s": 0,
-    "a": "MM",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/HND2410ICN1?t=MM18243438001824352800000150HNDICN_c0727e34c06cfc433013f3bc2e3039ef_12710&search_date=23122026&expected_price_uuid=01a2a12c-f630-8030-2991-822802569ecc&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=trGPtITTuo_dEA5jeN3LAA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=144"
-   },
-   "2027-10-25": {
-    "s": 0,
-    "a": "MM",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/HND2510ICN1?t=MM18244302001824439200000150HNDICN_e5ff3b71649b5a3ed62cbd19a8cd285b_12710&search_date=23122026&expected_price_uuid=01a2a12d-48b0-8031-67d2-a255b3c8a080&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=trGPtITTuo_dEA5jeN3LAA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=144"
-   },
    "2027-10-26": {
     "s": 0,
     "a": "MM",
@@ -826,12 +879,6 @@
     "a": "KE",
     "m": 170,
     "l": "https://www.aviasales.com/search/HND1011ICN1?t=KE18258120001825822200000170HNDICN_7f5ff0a0ab8f08b3029300c6f13bf9e5_21434&search_date=24122026&expected_price_uuid=01a2a5e0-4886-8031-693d-24f27c0eeedd&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SAui5hzm8Nsr_7ZMn8CI4w&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=242"
-   },
-   "2027-11-11": {
-    "s": 0,
-    "a": "KE",
-    "m": 160,
-    "l": "https://www.aviasales.com/search/HND1111ICN1?t=KE18258966001825906200000160HNDICN_9e3a79af76cb28dd87387c931c899500_22689&search_date=22122026&expected_price_uuid=01a29d59-5159-8030-a28e-593a0ce5cb0c&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=xgE6pSyD1wFZ6TJ5lupj3g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=257"
    },
    "2027-11-14": {
     "s": 0,
@@ -845,36 +892,26 @@
     "m": 160,
     "l": "https://www.aviasales.com/search/HND1511ICN1?t=KE18262422001826251800000160HNDICN_cc270e62313d6c4c98be3e2fed8d7929_22345&search_date=24122026&expected_price_uuid=01a2a930-e437-8031-61dd-8aed7d52720f&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=xgE6pSyD1wFZ6TJ5lupj3g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=254"
    },
-   "2027-11-25": {
-    "s": 0,
-    "a": "KE",
-    "m": 160,
-    "l": "https://www.aviasales.com/search/HND2511ICN1?t=KE18271062001827115800000160HNDICN_c0cfa756ea6a2290cf6faf9304a58198_22702&search_date=22122026&expected_price_uuid=01a29df8-ad5f-8031-6942-3d8dfd1110d5&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=xgE6pSyD1wFZ6TJ5lupj3g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=257"
-   },
    "2027-10-28": {
     "s": 0,
     "a": "MM",
     "m": 150,
-    "l": "https://www.aviasales.com/search/HND2810ICN1?t=MM18246894001824698400000150HNDICN_2538d9bc48a45e31b8022c54536f86c4_13202&search_date=29122026&expected_price_uuid=01a2c32b-cddd-8030-e9d1-3bcda5091aa6&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=trGPtITTuo_dEA5jeN3LAA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=152"
+    "l": "https://www.aviasales.com/search/HND2810ICN1?t=MM18246894001824698400000150HNDICN_2538d9bc48a45e31b8022c54536f86c4_12839&search_date=01012027&expected_price_uuid=01a2d07f-4e34-8031-2e06-f505585ead69&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=trGPtITTuo_dEA5jeN3LAA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=145"
    }
   },
   "seen": {
-   "2027-10-01": "2027-01-01T02:54:25.207Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-07": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
+   "2027-10-07": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z",
-   "2027-10-19": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2026-12-29T09:14:42.310Z",
-   "2027-10-25": "2026-12-29T09:14:42.310Z",
-   "2027-10-26": "2027-01-01T02:54:25.207Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-19": "2027-01-01T17:36:31.308Z",
+   "2027-10-26": "2027-01-01T17:36:31.308Z",
    "2027-11-10": "2026-12-30T08:52:41.484Z",
-   "2027-11-11": "2026-12-29T09:14:42.310Z",
-   "2027-11-14": "2027-01-01T02:54:25.207Z",
+   "2027-11-14": "2027-01-01T17:36:31.308Z",
    "2027-11-15": "2026-12-31T09:31:06.209Z",
-   "2027-11-25": "2026-12-29T09:14:42.310Z",
-   "2027-10-28": "2027-01-01T02:54:25.207Z"
+   "2027-10-28": "2027-01-01T17:36:31.308Z"
   }
  },
  "NRT-ICN|travelpayouts": {
@@ -883,7 +920,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 109,
    "2027-10-02": 109,
@@ -892,16 +929,12 @@
    "2027-10-12": 109,
    "2027-10-15": 109,
    "2027-10-19": 109,
-   "2027-10-24": 109,
-   "2027-10-25": 109,
    "2027-10-26": 110,
    "2027-11-10": 150,
-   "2027-11-11": 232,
    "2027-11-14": 148,
    "2027-11-15": 231,
-   "2027-11-25": 232,
    "2027-12-22": 498,
-   "2027-10-28": 106,
+   "2027-10-28": 110,
    "2027-12-28": 1122
   },
   "info": {
@@ -947,18 +980,6 @@
     "m": 150,
     "l": "https://www.aviasales.com/search/NRT1910ICN1?t=ZG18239361001823945100000150NRTICN_e42eba940ac13d61a9900cc9644d78c1_9510&search_date=30122026&expected_price_uuid=01a2c47e-c937-8030-6126-20df75346dce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_WegLDxls2GcqQC8EYjKrg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=109"
    },
-   "2027-10-24": {
-    "s": 0,
-    "a": "ZG",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/NRT2410ICN1?t=ZG18243681001824377100000150NRTICN_43c24be16dac36b3dc7bc96e2faa8054_9588&search_date=23122026&expected_price_uuid=01a2a12c-f630-8030-2991-822802569ecc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_WegLDxls2GcqQC8EYjKrg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=109"
-   },
-   "2027-10-25": {
-    "s": 0,
-    "a": "ZG",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/NRT2510ICN1?t=ZG18244545001824463500000150NRTICN_ed0f0acd4b5f07162434fd252196164d_9591&search_date=23122026&expected_price_uuid=01a2a12d-48b0-8031-67d2-a255b3c8a080&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_WegLDxls2GcqQC8EYjKrg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=109"
-   },
    "2027-10-26": {
     "s": 0,
     "a": "ZG",
@@ -970,12 +991,6 @@
     "a": "ET",
     "m": 150,
     "l": "https://www.aviasales.com/search/NRT1011ICN1?t=ET18258786001825887600000150NRTICN_9e6e44a09d240f281176c8c30e46d66c_13281&search_date=24122026&expected_price_uuid=01a2a5e0-4886-8031-693d-24f27c0eeedd&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TzCmSFur8XDAgvlbHZdYbQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=150"
-   },
-   "2027-11-11": {
-    "s": 0,
-    "a": "KE",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/NRT1111ICN1?t=KE18259218001825930800000150NRTICN_f9454bfc68b643c742cefbd30c9b164b_20519&search_date=22122026&expected_price_uuid=01a29d59-5159-8030-a28e-593a0ce5cb0c&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=c6v68syQ0vsOss4O_ea30g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=232"
    },
    "2027-11-14": {
     "s": 0,
@@ -989,12 +1004,6 @@
     "m": 165,
     "l": "https://www.aviasales.com/search/NRT1511ICN1?t=KE18263046001826314500000165NRTICN_6e387a5baa8633bf420c081e9d59e721_20245&search_date=24122026&expected_price_uuid=01a2a930-e437-8031-61dd-8aed7d52720f&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=kPkCMdsumGTgl42VJdY5SQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=231"
    },
-   "2027-11-25": {
-    "s": 0,
-    "a": "KE",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/NRT2511ICN1?t=KE18271314001827140400000150NRTICN_e07af1ef08b033cf05a15e6cb2ba7764_20509&search_date=22122026&expected_price_uuid=01a29df8-ad5f-8031-6942-3d8dfd1110d5&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=c6v68syQ0vsOss4O_ea30g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=232"
-   },
    "2027-12-22": {
     "s": 1,
     "a": "5J",
@@ -1005,7 +1014,7 @@
     "s": 0,
     "a": "ZG",
     "m": 150,
-    "l": "https://www.aviasales.com/search/NRT2810ICN1?t=ZG18247137001824722700000150NRTICN_a6dcd4a3c1581c40ca46a67ad5fb5eae_9266&search_date=29122026&expected_price_uuid=01a2c32b-cddd-8030-e9d1-3bcda5091aa6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_WegLDxls2GcqQC8EYjKrg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=106"
+    "l": "https://www.aviasales.com/search/NRT2810ICN1?t=ZG18247137001824722700000150NRTICN_a6dcd4a3c1581c40ca46a67ad5fb5eae_9707&search_date=01012027&expected_price_uuid=01a2d07f-4e34-8031-2e06-f505585ead69&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_WegLDxls2GcqQC8EYjKrg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=110"
    },
    "2027-12-28": {
     "s": 1,
@@ -1015,24 +1024,20 @@
    }
   },
   "seen": {
-   "2027-10-01": "2027-01-01T02:54:25.207Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-07": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
+   "2027-10-07": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z",
-   "2027-10-19": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2026-12-29T09:14:42.310Z",
-   "2027-10-25": "2026-12-29T09:14:42.310Z",
-   "2027-10-26": "2027-01-01T02:54:25.207Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-19": "2027-01-01T17:36:31.308Z",
+   "2027-10-26": "2027-01-01T17:36:31.308Z",
    "2027-11-10": "2026-12-30T08:52:41.484Z",
-   "2027-11-11": "2026-12-29T09:14:42.310Z",
-   "2027-11-14": "2027-01-01T02:54:25.207Z",
+   "2027-11-14": "2027-01-01T17:36:31.308Z",
    "2027-11-15": "2026-12-31T09:31:06.209Z",
-   "2027-11-25": "2026-12-29T09:14:42.310Z",
    "2027-12-22": "2027-01-01T02:54:25.207Z",
-   "2027-10-28": "2027-01-01T02:54:25.207Z",
-   "2027-12-28": "2027-01-01T02:54:25.207Z"
+   "2027-10-28": "2027-01-01T17:36:31.308Z",
+   "2027-12-28": "2027-01-01T17:36:31.308Z"
   }
  },
  "SDJ-ICN|travelpayouts": {
@@ -1041,7 +1046,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -1052,23 +1057,23 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 186,
    "2027-10-02": 149,
-   "2027-10-05": 174,
+   "2027-10-05": 171,
    "2027-10-07": 174,
-   "2027-10-08": 192,
+   "2027-10-08": 190,
    "2027-10-09": 142,
    "2027-10-10": 188,
    "2027-10-11": 189,
    "2027-10-12": 143,
-   "2027-10-23": 104,
+   "2027-10-23": 99,
    "2027-10-24": 152,
    "2027-10-27": 93,
    "2027-11-03": 220,
    "2027-11-09": 244,
-   "2027-11-13": 231,
+   "2027-11-13": 218,
    "2027-11-19": 244,
    "2027-11-21": 233,
    "2027-12-04": 221,
@@ -1084,9 +1089,10 @@
    "2027-11-17": 247,
    "2027-10-16": 110,
    "2027-10-21": 101,
-   "2027-10-22": 110,
+   "2027-10-22": 109,
    "2027-10-30": 110,
-   "2027-10-15": 110
+   "2027-10-15": 110,
+   "2027-10-04": 147
   },
   "info": {
    "2027-10-01": {
@@ -1103,9 +1109,9 @@
    },
    "2027-10-05": {
     "s": 1,
-    "a": "MM",
-    "m": 655,
-    "l": "https://www.aviasales.com/search/ICN0510HND1?t=MM18227697001822809000000655ICNKIXHND_6ead3331ce6c0e91931e8d7e997fd02d_15218&search_date=27122026&expected_price_uuid=01a2b5aa-6ed7-8031-68c1-9c149043586c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cq818LrVNTGIKKJKQHKgoA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=174"
+    "a": "WE",
+    "m": 1025,
+    "l": "https://www.aviasales.com/search/ICN0510HND1?t=WE18227475001822809000001025ICNKIXHND_9a8d1c70d3f78d831289acc83f8a9248_15131&search_date=01012027&expected_price_uuid=01a2d0d3-d7a4-8030-ee12-190523d9931f&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=lGPjUO19MtwL2WTr8l-SCA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=171"
    },
    "2027-10-07": {
     "s": 1,
@@ -1117,7 +1123,7 @@
     "s": 0,
     "a": "MM",
     "m": 140,
-    "l": "https://www.aviasales.com/search/ICN0810HND1?t=MM18230349001823043300000140ICNHND_e2bf9a47422cec0d36df017f63f069a2_16663&search_date=30122026&expected_price_uuid=01a2c720-6c4d-8030-24e4-8534810069dd&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=192"
+    "l": "https://www.aviasales.com/search/ICN0810HND1?t=MM18230349001823043300000140ICNHND_e2bf9a47422cec0d36df017f63f069a2_16794&search_date=01012027&expected_price_uuid=01a2d1fb-a6a7-8030-29b1-46aa2532771c&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=190"
    },
    "2027-10-09": {
     "s": 0,
@@ -1147,7 +1153,7 @@
     "s": 0,
     "a": "MM",
     "m": 140,
-    "l": "https://www.aviasales.com/search/ICN2310HND1?t=MM18243309001824339300000140ICNHND_c7aa23de51066967c108f3fb34798786_9144&search_date=31122026&expected_price_uuid=01a2cbcf-cede-8040-6e11-0e8592060bdb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=104"
+    "l": "https://www.aviasales.com/search/ICN2310HND1?t=MM18243309001824339300000140ICNHND_c7aa23de51066967c108f3fb34798786_8726&search_date=01012027&expected_price_uuid=01a2d065-e2b9-8040-2f9b-c2a94047afde&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
    },
    "2027-10-24": {
     "s": 0,
@@ -1177,7 +1183,7 @@
     "s": 0,
     "a": "KE",
     "m": 130,
-    "l": "https://www.aviasales.com/search/ICN1311HND1?t=KE18261384001826146200000130ICNHND_42e28c088aea77631877366123d0d66c_20203&search_date=28122026&expected_price_uuid=01a2bec3-e9fc-8040-2d61-46f2f92b1c9b&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=OY3SzkaaCOr3sGWUausMzg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=231"
+    "l": "https://www.aviasales.com/search/ICN1311HND1?t=KE18261384001826146200000130ICNHND_42e28c088aea77631877366123d0d66c_19297&search_date=01012027&expected_price_uuid=01a2d052-f1a1-8040-238a-f2ef824ecbec&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=OY3SzkaaCOr3sGWUausMzg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=218"
    },
    "2027-11-19": {
     "s": 0,
@@ -1273,7 +1279,7 @@
     "s": 0,
     "a": "MM",
     "m": 140,
-    "l": "https://www.aviasales.com/search/ICN2210HND1?t=MM18242445001824252900000140ICNHND_249c84d7cee739387e24b2949d5bcae2_9674&search_date=30122026&expected_price_uuid=01a2c8b9-be41-8030-e557-ed26cde0c8db&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=110"
+    "l": "https://www.aviasales.com/search/ICN2210HND1?t=MM18242445001824252900000140ICNHND_249c84d7cee739387e24b2949d5bcae2_9664&search_date=01012027&expected_price_uuid=01a2d0eb-8430-8030-2f7f-fccb017ec5b2&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=109"
    },
    "2027-10-30": {
     "s": 0,
@@ -1286,42 +1292,49 @@
     "a": "MM",
     "m": 140,
     "l": "https://www.aviasales.com/search/ICN1510HND1?t=MM18236397001823648100000140ICNHND_63532602b14ae8a81117d8ad67ffed4a_9703&search_date=31122026&expected_price_uuid=01a2ccd5-f0aa-8030-6183-ab1d640564f3&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=110"
+   },
+   "2027-10-04": {
+    "s": 1,
+    "a": "MM",
+    "m": 945,
+    "l": "https://www.aviasales.com/search/ICN0410HND1?t=MM18226833001822740000000945ICNKIXITMHND_1bdbcd427ea0d274c645cd2029af0572_13021&search_date=01012027&expected_price_uuid=01a2d06c-14f9-8031-644d-de4816c16162&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g8Eb5osSnWtpVLJxS7CzVg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=147"
    }
   },
   "seen": {
    "2027-10-01": "2026-12-30T08:52:41.484Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-05": "2027-01-01T02:54:25.207Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z",
    "2027-10-07": "2026-12-30T08:52:41.484Z",
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-23": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
-   "2027-10-27": "2027-01-01T02:54:25.207Z",
-   "2027-11-03": "2027-01-01T02:54:25.207Z",
-   "2027-11-09": "2027-01-01T02:54:25.207Z",
-   "2027-11-13": "2027-01-01T02:54:25.207Z",
-   "2027-11-19": "2027-01-01T02:54:25.207Z",
-   "2027-11-21": "2027-01-01T02:54:25.207Z",
-   "2027-12-04": "2027-01-01T02:54:25.207Z",
-   "2027-12-05": "2027-01-01T02:54:25.207Z",
-   "2027-12-08": "2027-01-01T02:54:25.207Z",
-   "2027-12-09": "2027-01-01T02:54:25.207Z",
-   "2027-12-15": "2027-01-01T02:54:25.207Z",
+   "2027-10-23": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
+   "2027-10-27": "2027-01-01T17:36:31.308Z",
+   "2027-11-03": "2027-01-01T17:36:31.308Z",
+   "2027-11-09": "2027-01-01T17:36:31.308Z",
+   "2027-11-13": "2027-01-01T17:36:31.308Z",
+   "2027-11-19": "2027-01-01T17:36:31.308Z",
+   "2027-11-21": "2027-01-01T17:36:31.308Z",
+   "2027-12-04": "2027-01-01T17:36:31.308Z",
+   "2027-12-05": "2027-01-01T17:36:31.308Z",
+   "2027-12-08": "2027-01-01T17:36:31.308Z",
+   "2027-12-09": "2027-01-01T17:36:31.308Z",
+   "2027-12-15": "2027-01-01T17:36:31.308Z",
    "2027-12-17": "2026-12-30T08:52:41.484Z",
    "2027-12-20": "2027-01-01T02:54:25.207Z",
-   "2027-11-08": "2027-01-01T02:54:25.207Z",
-   "2027-11-12": "2027-01-01T02:54:25.207Z",
-   "2027-11-16": "2027-01-01T02:54:25.207Z",
-   "2027-11-17": "2027-01-01T02:54:25.207Z",
-   "2027-10-16": "2027-01-01T02:54:25.207Z",
-   "2027-10-21": "2027-01-01T02:54:25.207Z",
-   "2027-10-22": "2027-01-01T02:54:25.207Z",
-   "2027-10-30": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z"
+   "2027-11-08": "2027-01-01T17:36:31.308Z",
+   "2027-11-12": "2027-01-01T17:36:31.308Z",
+   "2027-11-16": "2027-01-01T17:36:31.308Z",
+   "2027-11-17": "2027-01-01T17:36:31.308Z",
+   "2027-10-16": "2027-01-01T17:36:31.308Z",
+   "2027-10-21": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z",
+   "2027-10-30": "2027-01-01T17:36:31.308Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-04": "2027-01-01T17:36:31.308Z"
   }
  },
  "ICN-NRT|travelpayouts": {
@@ -1330,23 +1343,23 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 98,
    "2027-10-02": 113,
-   "2027-10-05": 101,
+   "2027-10-05": 102,
    "2027-10-07": 99,
    "2027-10-08": 102,
    "2027-10-09": 102,
    "2027-10-10": 101,
    "2027-10-11": 128,
    "2027-10-12": 101,
-   "2027-10-23": 95,
+   "2027-10-23": 96,
    "2027-10-24": 101,
    "2027-10-27": 97,
    "2027-11-03": 205,
    "2027-11-09": 244,
-   "2027-11-13": 185,
+   "2027-11-13": 179,
    "2027-11-19": 199,
    "2027-11-21": 191,
    "2027-12-04": 222,
@@ -1363,9 +1376,10 @@
    "2027-11-17": 203,
    "2027-10-16": 101,
    "2027-10-21": 101,
-   "2027-10-22": 101,
+   "2027-10-22": 102,
    "2027-10-30": 101,
-   "2027-10-15": 102
+   "2027-10-15": 102,
+   "2027-10-04": 104
   },
   "info": {
    "2027-10-01": {
@@ -1384,7 +1398,7 @@
     "s": 0,
     "a": "ZG",
     "m": 155,
-    "l": "https://www.aviasales.com/search/ICN0510NRT1?t=ZG18227409001822750200000155ICNNRT_a303e5495a3548366378f740801bfeeb_8872&search_date=27122026&expected_price_uuid=01a2b5aa-6ed7-8031-68c1-9c149043586c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=101"
+    "l": "https://www.aviasales.com/search/ICN0510NRT1?t=ZG18227409001822750200000155ICNNRT_a303e5495a3548366378f740801bfeeb_9010&search_date=01012027&expected_price_uuid=01a2d0d3-d7a4-8030-ee12-190523d9931f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=102"
    },
    "2027-10-07": {
     "s": 0,
@@ -1396,7 +1410,7 @@
     "s": 0,
     "a": "ZG",
     "m": 155,
-    "l": "https://www.aviasales.com/search/ICN0810NRT1?t=ZG18230001001823009400000155ICNNRT_45b9fccc1debf9844617ab1d192df97f_8895&search_date=30122026&expected_price_uuid=01a2c720-6c4d-8030-24e4-8534810069dd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=102"
+    "l": "https://www.aviasales.com/search/ICN0810NRT1?t=ZG18230001001823009400000155ICNNRT_45b9fccc1debf9844617ab1d192df97f_9010&search_date=01012027&expected_price_uuid=01a2d1fb-a6a7-8030-29b1-46aa2532771c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=102"
    },
    "2027-10-09": {
     "s": 0,
@@ -1426,7 +1440,7 @@
     "s": 0,
     "a": "ZG",
     "m": 155,
-    "l": "https://www.aviasales.com/search/ICN2310NRT1?t=ZG18242961001824305400000155ICNNRT_16cd6e32c3f2f014974192c8f3b4b9c6_8274&search_date=31122026&expected_price_uuid=01a2cbcf-cede-8040-6e11-0e8592060bdb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=95"
+    "l": "https://www.aviasales.com/search/ICN2310NRT1?t=ZG18242961001824305400000155ICNNRT_16cd6e32c3f2f014974192c8f3b4b9c6_8474&search_date=01012027&expected_price_uuid=01a2d065-e2b9-8040-2f9b-c2a94047afde&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=96"
    },
    "2027-10-24": {
     "s": 0,
@@ -1453,10 +1467,10 @@
     "l": "https://www.aviasales.com/search/ICN0911NRT1?t=KE18257832001825791600000140ICNNRT_c69210fa0511e6c5e8181cbbc1eb2682_21332&search_date=26122026&expected_price_uuid=01a2b494-445f-8031-6df3-f8fa1fae3e82&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=CJQ9nKcWXuIBePX1yW_EUQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=244"
    },
    "2027-11-13": {
-    "s": 0,
-    "a": "ET",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/ICN1311NRT1?t=ET18261246001826133600000150ICNNRT_a0a198e7ccd4b064ec8e87334f80ff55_16154&search_date=28122026&expected_price_uuid=01a2bec3-e9fc-8040-2d61-46f2f92b1c9b&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Lt6useTcqB_3-fnNePrkGA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=185"
+    "s": 1,
+    "a": "PR",
+    "m": 780,
+    "l": "https://www.aviasales.com/search/ICN1311NRT1?t=PR18260904001826137200000780ICNMNLNRT_63689c017090ea443cdb903293a75470_15869&search_date=01012027&expected_price_uuid=01a2d052-f1a1-8040-238a-f2ef824ecbec&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=PSV-sMQYGId3L1Hv-L7-UA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=179"
    },
    "2027-11-19": {
     "s": 0,
@@ -1558,7 +1572,7 @@
     "s": 0,
     "a": "ZG",
     "m": 155,
-    "l": "https://www.aviasales.com/search/ICN2210NRT1?t=ZG18242097001824219000000155ICNNRT_4635677161c1ba007b53955ea8ff48e4_8902&search_date=30122026&expected_price_uuid=01a2c8b9-be41-8030-e557-ed26cde0c8db&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=101"
+    "l": "https://www.aviasales.com/search/ICN2210NRT1?t=ZG18242097001824219000000155ICNNRT_4635677161c1ba007b53955ea8ff48e4_9010&search_date=01012027&expected_price_uuid=01a2d0eb-8430-8030-2f7f-fccb017ec5b2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=102"
    },
    "2027-10-30": {
     "s": 0,
@@ -1571,43 +1585,50 @@
     "a": "ZG",
     "m": 155,
     "l": "https://www.aviasales.com/search/ICN1510NRT1?t=ZG18236049001823614200000155ICNNRT_afcd5f7eb1bf073cb54c56e8a0d5605c_8994&search_date=31122026&expected_price_uuid=01a2ccd5-f0aa-8030-6183-ab1d640564f3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=102"
+   },
+   "2027-10-04": {
+    "s": 0,
+    "a": "ZG",
+    "m": 155,
+    "l": "https://www.aviasales.com/search/ICN0410NRT1?t=ZG18226545001822663800000155ICNNRT_7a6f967e08c520b1253a2cae7b3f015e_9160&search_date=01012027&expected_price_uuid=01a2d06c-14f9-8031-644d-de4816c16162&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMZCVRWrY6iOI-ZpfDT1IQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=104"
    }
   },
   "seen": {
    "2027-10-01": "2026-12-30T08:52:41.484Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-05": "2027-01-01T02:54:25.207Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z",
    "2027-10-07": "2026-12-30T08:52:41.484Z",
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-23": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
-   "2027-10-27": "2027-01-01T02:54:25.207Z",
-   "2027-11-03": "2027-01-01T02:54:25.207Z",
-   "2027-11-09": "2027-01-01T02:54:25.207Z",
-   "2027-11-13": "2027-01-01T02:54:25.207Z",
-   "2027-11-19": "2027-01-01T02:54:25.207Z",
-   "2027-11-21": "2027-01-01T02:54:25.207Z",
-   "2027-12-04": "2027-01-01T02:54:25.207Z",
-   "2027-12-05": "2027-01-01T02:54:25.207Z",
-   "2027-12-08": "2027-01-01T02:54:25.207Z",
-   "2027-12-09": "2027-01-01T02:54:25.207Z",
-   "2027-12-15": "2027-01-01T02:54:25.207Z",
+   "2027-10-23": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
+   "2027-10-27": "2027-01-01T17:36:31.308Z",
+   "2027-11-03": "2027-01-01T17:36:31.308Z",
+   "2027-11-09": "2027-01-01T17:36:31.308Z",
+   "2027-11-13": "2027-01-01T17:36:31.308Z",
+   "2027-11-19": "2027-01-01T17:36:31.308Z",
+   "2027-11-21": "2027-01-01T17:36:31.308Z",
+   "2027-12-04": "2027-01-01T17:36:31.308Z",
+   "2027-12-05": "2027-01-01T17:36:31.308Z",
+   "2027-12-08": "2027-01-01T17:36:31.308Z",
+   "2027-12-09": "2027-01-01T17:36:31.308Z",
+   "2027-12-15": "2027-01-01T17:36:31.308Z",
    "2027-12-17": "2026-12-30T08:52:41.484Z",
    "2027-12-20": "2027-01-01T02:54:25.207Z",
    "2027-12-22": "2027-01-01T02:54:25.207Z",
-   "2027-11-08": "2027-01-01T02:54:25.207Z",
-   "2027-11-12": "2027-01-01T02:54:25.207Z",
-   "2027-11-16": "2027-01-01T02:54:25.207Z",
-   "2027-11-17": "2027-01-01T02:54:25.207Z",
-   "2027-10-16": "2027-01-01T02:54:25.207Z",
-   "2027-10-21": "2027-01-01T02:54:25.207Z",
-   "2027-10-22": "2027-01-01T02:54:25.207Z",
-   "2027-10-30": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z"
+   "2027-11-08": "2027-01-01T17:36:31.308Z",
+   "2027-11-12": "2027-01-01T17:36:31.308Z",
+   "2027-11-16": "2027-01-01T17:36:31.308Z",
+   "2027-11-17": "2027-01-01T17:36:31.308Z",
+   "2027-10-16": "2027-01-01T17:36:31.308Z",
+   "2027-10-21": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z",
+   "2027-10-30": "2027-01-01T17:36:31.308Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-04": "2027-01-01T17:36:31.308Z"
   }
  },
  "HIJ-ICN|travelpayouts": {
@@ -1616,7 +1637,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -1627,11 +1648,12 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-11": 197,
    "2027-11-12": 216,
-   "2027-10-01": 143
+   "2027-10-01": 143,
+   "2027-11-07": 206
   },
   "info": {
    "2027-11-11": {
@@ -1651,12 +1673,19 @@
     "a": "ZE",
     "m": 90,
     "l": "https://www.aviasales.com/search/FUK0110ICN1?t=ZE18223902001822395600000090FUKICN_e7ddb8f52af5ce2c76e98d628d92fdf2_12574&search_date=30122026&expected_price_uuid=01a2c825-5041-8030-acdd-7e21a6548f6e&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=FAILlPuOU00h-zD_hlg0Fg&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=143"
+   },
+   "2027-11-07": {
+    "s": 0,
+    "a": "KE",
+    "m": 90,
+    "l": "https://www.aviasales.com/search/FUK0711ICN1?t=KE18255834001825588800000090FUKICN_4597f2d49119cbef6a4478b5d2d3faf8_18225&search_date=01012027&expected_price_uuid=01a2d223-f2c0-8030-a265-3f632b8e6176&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=rD2iFvL1Kx2IeSCpqqVdfA&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=206"
    }
   },
   "seen": {
-   "2027-11-11": "2027-01-01T02:54:25.207Z",
-   "2027-11-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-01": "2027-01-01T02:54:25.207Z"
+   "2027-11-11": "2027-01-01T17:36:31.308Z",
+   "2027-11-12": "2027-01-01T17:36:31.308Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
+   "2027-11-07": "2027-01-01T17:36:31.308Z"
   }
  },
  "ICN-FUK|travelpayouts": {
@@ -1665,7 +1694,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-08": 191,
    "2027-10-09": 193,
@@ -1713,12 +1742,12 @@
    }
   },
   "seen": {
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
-   "2027-10-06": "2027-01-01T02:54:25.207Z",
-   "2027-10-01": "2027-01-01T02:54:25.207Z"
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
+   "2027-10-06": "2027-01-01T17:36:31.308Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z"
   }
  },
  "KIX-PUS|travelpayouts": {
@@ -1727,7 +1756,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-15": 248
   },
@@ -1740,7 +1769,7 @@
    }
   },
   "seen": {
-   "2027-11-15": "2027-01-01T02:54:25.207Z"
+   "2027-11-15": "2027-01-01T17:36:31.308Z"
   }
  },
  "PUS-KIX|travelpayouts": {
@@ -1749,20 +1778,28 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
-   "2027-10-11": 149
+   "2027-10-11": 137,
+   "2027-10-22": 143
   },
   "info": {
    "2027-10-11": {
     "s": 0,
     "a": "ZE",
-    "m": 95,
-    "l": "https://www.aviasales.com/search/PUS1110KIX1?t=ZE18232449001823250600000095PUSKIX_c76fc4a6638888356211d88ab2dd056b_13013&search_date=29122026&expected_price_uuid=01a2bf52-bcb4-8030-a434-419cef67e222&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OitBADkeK32Spw9PiyJ2tw&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=149"
+    "m": 90,
+    "l": "https://www.aviasales.com/search/PUS1110KIX1?t=ZE18232614001823266800000090PUSKIX_e9c7b3a52753971b702ab00e477dcf95_12131&search_date=01012027&expected_price_uuid=01a2cf51-a113-8040-6bc9-06d934c1f956&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=aAwIbDiKEZ-_vBdNLLbHdw&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=137"
+   },
+   "2027-10-22": {
+    "s": 0,
+    "a": "LJ",
+    "m": 70,
+    "l": "https://www.aviasales.com/search/PUS2210KIX1?t=LJ18241935001824197700000070PUSKIX_5ace54721841428604faaa7a7b49d653_12639&search_date=01012027&expected_price_uuid=01a2d0ec-1931-8031-6e67-9857e0db0d46&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=qnxcjnFaInMFepYaPRROeQ&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=143"
    }
   },
   "seen": {
-   "2027-10-11": "2027-01-01T02:54:25.207Z"
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z"
   }
  },
  "PUS-HND|travelpayouts": {
@@ -1771,10 +1808,12 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-17": 226,
-   "2027-11-09": 305
+   "2027-11-09": 305,
+   "2027-10-05": 181,
+   "2027-10-22": 201
   },
   "info": {
    "2027-10-17": {
@@ -1788,11 +1827,25 @@
     "a": "KE",
     "m": 360,
     "l": "https://www.aviasales.com/search/PUS0911HND1?t=KE18257790001825800600000360PUSGMPICNHND_f2fd95d971e30c23a226a35c5c5a73ba_26679&search_date=28122026&expected_price_uuid=01a2bd87-992a-8030-2cd5-620325b28a83&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=A7KcztH8seEk0s-wjkHibA&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=305"
+   },
+   "2027-10-05": {
+    "s": 1,
+    "a": "LJ",
+    "m": 810,
+    "l": "https://www.aviasales.com/search/PUS0510HND1?t=LJ18227250001822773600000810PUSNGOHND_d86af927e167f8e23a12ef84e250c3ab_15984&search_date=01012027&expected_price_uuid=01a2d046-9ff2-8030-e933-6038a12026e1&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OLXfCbR-NEMtCSkTF7By1Q&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=181"
+   },
+   "2027-10-22": {
+    "s": 1,
+    "a": "KE",
+    "m": 970,
+    "l": "https://www.aviasales.com/search/PUS2210HND1?t=MM18241947001824252900000970PUSGMPICNHND_367b67b736da533284ab5aa314263bc9_17804&search_date=01012027&expected_price_uuid=01a2d0ec-513e-8031-22e5-43f9b544a33c&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T_Wm8AUw7h2EFhFRKSIsEQ&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=201"
    }
   },
   "seen": {
    "2027-10-17": "2026-12-31T09:31:06.209Z",
-   "2027-11-09": "2027-01-01T02:54:25.207Z"
+   "2027-11-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z"
   }
  },
  "PUS-NRT|travelpayouts": {
@@ -1801,10 +1854,12 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-17": 191,
-   "2027-11-09": 203
+   "2027-11-09": 203,
+   "2027-10-05": 162,
+   "2027-10-22": 176
   },
   "info": {
    "2027-10-17": {
@@ -1818,11 +1873,25 @@
     "a": "KE",
     "m": 130,
     "l": "https://www.aviasales.com/search/PUS0911NRT1?t=KE18257772001825785000000130PUSNRT_c19b8a972ba9dbc2b9f9a88741c0a219_17793&search_date=28122026&expected_price_uuid=01a2bd87-992a-8030-2cd5-620325b28a83&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=DXsQaXdVhwiUvMdxiGDm7Q&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=203"
+   },
+   "2027-10-05": {
+    "s": 0,
+    "a": "LJ",
+    "m": 120,
+    "l": "https://www.aviasales.com/search/PUS0510NRT1?t=LJ18227229001822730100000120PUSNRT_635fc3e3750f0b3720002cba023dfa45_14350&search_date=01012027&expected_price_uuid=01a2d046-9ff2-8030-e933-6038a12026e1&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=qc09a5hZtZjIdD8ox251-w&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=162"
+   },
+   "2027-10-22": {
+    "s": 0,
+    "a": "LJ",
+    "m": 120,
+    "l": "https://www.aviasales.com/search/PUS2210NRT1?t=LJ18241917001824198900000120PUSNRT_d294a80417f256f0ef8b2ac759a03fe2_15609&search_date=01012027&expected_price_uuid=01a2d0ec-513e-8031-22e5-43f9b544a33c&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=qc09a5hZtZjIdD8ox251-w&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=176"
    }
   },
   "seen": {
    "2027-10-17": "2026-12-31T09:31:06.209Z",
-   "2027-11-09": "2027-01-01T02:54:25.207Z"
+   "2027-11-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z"
   }
  },
  "HND-PUS|travelpayouts": {
@@ -1831,7 +1900,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-15": 312
   },
@@ -1853,7 +1922,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-11-15": 225
   },
@@ -1875,7 +1944,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -1886,7 +1955,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-24": 119
   },
@@ -1899,7 +1968,7 @@
    }
   },
   "seen": {
-   "2027-10-24": "2027-01-01T02:54:25.207Z"
+   "2027-10-24": "2027-01-01T17:36:31.308Z"
   }
  },
  "GMP-KIX|travelpayouts": {
@@ -1908,11 +1977,11 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 146,
    "2027-10-07": 97,
-   "2027-10-08": 141,
+   "2027-10-08": 116,
    "2027-10-09": 185,
    "2027-10-10": 182,
    "2027-10-11": 116,
@@ -1924,7 +1993,18 @@
    "2027-12-08": 190,
    "2027-12-09": 190,
    "2027-12-14": 198,
-   "2027-11-13": 198
+   "2027-11-13": 198,
+   "2027-10-02": 186,
+   "2027-10-13": 72,
+   "2027-10-14": 90,
+   "2027-10-16": 99,
+   "2027-10-20": 72,
+   "2027-10-22": 98,
+   "2027-10-26": 72,
+   "2027-10-29": 99,
+   "2027-10-30": 99,
+   "2027-10-31": 176,
+   "2027-11-22": 194
   },
   "info": {
    "2027-10-01": {
@@ -1943,7 +2023,7 @@
     "s": 0,
     "a": "MM",
     "m": 105,
-    "l": "https://www.aviasales.com/search/GMP0810KIX1?t=MM18230010001823007300000105GMPKIX_5672cb2feb74055654c6dabc15c7afdc_12247&search_date=30122026&expected_price_uuid=01a2c720-972a-8030-aed1-3a5b11088f8a&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=141"
+    "l": "https://www.aviasales.com/search/GMP0810KIX1?t=MM18230010001823007300000105GMPKIX_5672cb2feb74055654c6dabc15c7afdc_10300&search_date=01012027&expected_price_uuid=01a2d1fb-bea2-8031-6210-cc9096ad076c&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=116"
    },
    "2027-10-09": {
     "s": 0,
@@ -2016,24 +2096,101 @@
     "a": "KE",
     "m": 110,
     "l": "https://www.aviasales.com/search/GMP1311KIX1?t=KE18260979001826104500000110GMPKIX_9f647c118c5dad20da4e876c639370b1_17454&search_date=30122026&expected_price_uuid=01a2c80d-a8cd-8030-63db-61079ecfa9a0&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0GgeUnrMe-rHC_sDTiTXuw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=198"
+   },
+   "2027-10-02": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP0210KIX1?t=MM18224967001822503000000105GMPKIX_743d600dec3fe4e5def9b5f161db713a_16464&search_date=01012027&expected_price_uuid=01a2d0fe-cd95-8030-2bdf-87e0a4303a7e&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=ZAPkdn0NNfZQoqpEpQDiuw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=186"
+   },
+   "2027-10-13": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP1310KIX1?t=MM18234330001823439300000105GMPKIX_e28cf716eb81e66fb81c8144f0dc352a_6334&search_date=01012027&expected_price_uuid=01a2d0fe-c8e1-8030-ac26-1283f2f1c004&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=72"
+   },
+   "2027-10-14": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP1410KIX1?t=MM18235194001823525700000105GMPKIX_81f69713485cea0bdb72d824bb207e1e_8005&search_date=01012027&expected_price_uuid=01a2d0fe-d2fd-8031-2b12-63516fb3adf4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=90"
+   },
+   "2027-10-16": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP1610KIX1?t=MM18236859001823692200000105GMPKIX_a79b69a27af7379fa0c9bd3e8db5e4cd_8742&search_date=01012027&expected_price_uuid=01a2d0fe-d183-8030-af8e-5764389bfe55&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+   },
+   "2027-10-20": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP2010KIX1?t=MM18240378001824044100000105GMPKIX_ed3e54724294c4fb776a140772aa3808_6334&search_date=01012027&expected_price_uuid=01a2d0fe-c8df-8030-aa00-2398b1c4b29b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=72"
+   },
+   "2027-10-22": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP2210KIX1?t=MM18242043001824210600000105GMPKIX_200a2df6896e330f5c58ae047cb7811a_8686&search_date=01012027&expected_price_uuid=01a2d0eb-ceb6-8030-a5e7-a8b8adbc16f0&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=98"
+   },
+   "2027-10-26": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP2610KIX1?t=MM18245499001824556200000105GMPKIX_a8273592cb9d40b561917511804cde84_6334&search_date=01012027&expected_price_uuid=01a2d0fe-bdc8-8030-e888-253e4920fdcb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=72"
+   },
+   "2027-10-29": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP2910KIX1?t=MM18248091001824815400000105GMPKIX_a4668b97668d8be12cbe2304a1dd4ebb_8742&search_date=01012027&expected_price_uuid=01a2d0fe-bb55-8030-adc5-43286ce75578&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+   },
+   "2027-10-30": {
+    "s": 0,
+    "a": "MM",
+    "m": 105,
+    "l": "https://www.aviasales.com/search/GMP3010KIX1?t=MM18249018001824908100000105GMPKIX_95d3747582051b7fb2e6e054f6fd2290_8742&search_date=01012027&expected_price_uuid=01a2d0fe-bd9d-8030-2515-efa90a0f186a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X0WD_FPtHP7vfmW3JHGuDg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+   },
+   "2027-10-31": {
+    "s": 0,
+    "a": "KE",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/GMP3110KIX1?t=KE18249693001824975900000110GMPKIX_dcda7f1fb6176d968eebef2dcf2fb012_15552&search_date=01012027&expected_price_uuid=01a2d0fe-d580-8030-2ba7-0dc17a7b6616&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=CrC8edqKDzp55uIPxfwQsw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=176"
+   },
+   "2027-11-22": {
+    "s": 0,
+    "a": "KE",
+    "m": 110,
+    "l": "https://www.aviasales.com/search/GMP2211KIX1?t=KE18268755001826882100000110GMPKIX_39f95068afc5066148bab96150a900c4_17143&search_date=01012027&expected_price_uuid=01a2d0a8-53b7-8031-2485-8bc633f3ad1b&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0GgeUnrMe-rHC_sDTiTXuw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=194"
    }
   },
   "seen": {
-   "2027-10-01": "2027-01-01T02:54:25.207Z",
-   "2027-10-07": "2027-01-01T02:54:25.207Z",
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
-   "2027-10-19": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
+   "2027-10-07": "2027-01-01T17:36:31.308Z",
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
+   "2027-10-19": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
    "2027-10-25": "2026-12-31T09:31:06.209Z",
-   "2027-11-27": "2027-01-01T02:54:25.207Z",
-   "2027-11-30": "2027-01-01T02:54:25.207Z",
-   "2027-12-08": "2027-01-01T02:54:25.207Z",
-   "2027-12-09": "2027-01-01T02:54:25.207Z",
-   "2027-12-14": "2027-01-01T02:54:25.207Z",
-   "2027-11-13": "2027-01-01T02:54:25.207Z"
+   "2027-11-27": "2027-01-01T17:36:31.308Z",
+   "2027-11-30": "2027-01-01T17:36:31.308Z",
+   "2027-12-08": "2027-01-01T17:36:31.308Z",
+   "2027-12-09": "2027-01-01T17:36:31.308Z",
+   "2027-12-14": "2027-01-01T17:36:31.308Z",
+   "2027-11-13": "2027-01-01T17:36:31.308Z",
+   "2027-10-02": "2027-01-01T17:36:31.308Z",
+   "2027-10-13": "2027-01-01T17:36:31.308Z",
+   "2027-10-14": "2027-01-01T17:36:31.308Z",
+   "2027-10-16": "2027-01-01T17:36:31.308Z",
+   "2027-10-20": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z",
+   "2027-10-26": "2027-01-01T17:36:31.308Z",
+   "2027-10-29": "2027-01-01T17:36:31.308Z",
+   "2027-10-30": "2027-01-01T17:36:31.308Z",
+   "2027-10-31": "2027-01-01T17:36:31.308Z",
+   "2027-11-22": "2027-01-01T17:36:31.308Z"
   }
  },
  "KIX-GMP|travelpayouts": {
@@ -2042,11 +2199,11 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-08": 107,
    "2027-10-24": 86,
-   "2027-12-01": 211
+   "2027-12-01": 213
   },
   "info": {
    "2027-10-08": {
@@ -2059,19 +2216,19 @@
     "s": 0,
     "a": "MM",
     "m": 115,
-    "l": "https://www.aviasales.com/search/KIX2410GMP1?t=MM18243876001824394500000115KIXGMP_be300f2291af660803542a46fa59676b_7576&search_date=30122026&expected_price_uuid=01a2c73d-b423-8040-6b73-6d126850771c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P9bueo3zfz_2eQ3h7UHkWg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=86"
+    "l": "https://www.aviasales.com/search/KIX2410GMP1?t=MM18243876001824394500000115KIXGMP_be300f2291af660803542a46fa59676b_7634&search_date=01012027&expected_price_uuid=01a2d251-3656-8040-66e1-ee05c99909be&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P9bueo3zfz_2eQ3h7UHkWg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=86"
    },
    "2027-12-01": {
     "s": 0,
     "a": "KE",
-    "m": 125,
-    "l": "https://www.aviasales.com/search/KIX0112GMP1?t=KE18276642001827671700000125KIXGMP_60a64dc3f13ba008a6287b7d176cc8c9_18642&search_date=30122026&expected_price_uuid=01a2c79e-c7ff-8040-2bc6-510e2cb27ffc&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FN4jFLuY9PPC8cf-bf9yFA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=211"
+    "m": 120,
+    "l": "https://www.aviasales.com/search/KIX0112GMP1?t=KE18276909001827698100000120KIXGMP_087b2d48be0ab6e1d0ded07676301f85_18829&search_date=01012027&expected_price_uuid=01a2d24c-8807-8040-2e69-446e4d969126&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fQECZUCdp-91gyyK7km_0g&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=213"
    }
   },
   "seen": {
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
-   "2027-12-01": "2027-01-01T02:54:25.207Z"
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
+   "2027-12-01": "2027-01-01T17:36:31.308Z"
   }
  },
  "HND-GMP|travelpayouts": {
@@ -2080,7 +2237,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 186,
    "2027-10-02": 203,
@@ -2089,16 +2246,12 @@
    "2027-10-12": 158,
    "2027-10-15": 179,
    "2027-10-19": 156,
-   "2027-10-24": 165,
-   "2027-10-25": 155,
    "2027-10-26": 155,
    "2027-11-10": 313,
-   "2027-11-11": 350,
    "2027-11-14": 327,
    "2027-11-15": 319,
-   "2027-11-25": 350,
    "2027-12-22": 1205,
-   "2027-10-28": 169
+   "2027-10-28": 160
   },
   "info": {
    "2027-10-01": {
@@ -2143,18 +2296,6 @@
     "m": 640,
     "l": "https://www.aviasales.com/search/HND1910GMP1?t=MM18239304001823968800000640HNDKIXGMP_915c1d5bf2561d3b6ef76c61646f3526_13554&search_date=30122026&expected_price_uuid=01a2c47e-c937-8030-6126-20df75346dce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ThBIMxQkU199G8Y8A7f7w&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=156"
    },
-   "2027-10-24": {
-    "s": 1,
-    "a": "NH",
-    "m": 1155,
-    "l": "https://www.aviasales.com/search/HND2410GMP1?t=MM18244116001824480900001155HNDKIXGMP_9f035c6ba8e4b1dc17c0245487e2d9d1_14564&search_date=23122026&expected_price_uuid=01a2a12c-f630-8030-2991-822802569ecc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dSmWs8XjMtZyYFnlkpQUKA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=165"
-   },
-   "2027-10-25": {
-    "s": 1,
-    "a": "JL",
-    "m": 1175,
-    "l": "https://www.aviasales.com/search/HND2510GMP1?t=MM18244968001824567300001175HNDKIXGMP_7c25701c136e75ed97400e9645cd4087_13675&search_date=23122026&expected_price_uuid=01a2a12d-48b0-8031-67d2-a255b3c8a080&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B0rwQLxiG9u8mqYDye7_VQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=155"
-   },
    "2027-10-26": {
     "s": 1,
     "a": "JL",
@@ -2166,12 +2307,6 @@
     "a": "JL",
     "m": 485,
     "l": "https://www.aviasales.com/search/HND1011GMP1?t=KE18258282001825857300000485HNDITMKIXGMP_dc583d9b2f04571f27770da99a98fb12_27802&search_date=24122026&expected_price_uuid=01a2a5e0-4886-8031-693d-24f27c0eeedd&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=S9Vm-OGYoCWpfVUeBFB1pQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=313"
-   },
-   "2027-11-11": {
-    "s": 0,
-    "a": "KE",
-    "m": 150,
-    "l": "https://www.aviasales.com/search/HND1111GMP1?t=KE18259635001825972500000150HNDGMP_2d00638912599b49fce5a9304d4062da_30869&search_date=22122026&expected_price_uuid=01a29d59-5159-8030-a28e-593a0ce5cb0c&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=7-m1Gq8cIa4Y9RfPCvOjbQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=350"
    },
    "2027-11-14": {
     "s": 1,
@@ -2185,12 +2320,6 @@
     "m": 485,
     "l": "https://www.aviasales.com/search/HND1511GMP1?t=KE18262602001826289300000485HNDITMKIXGMP_215eee99fdc33b92087d4ed6833edf60_28033&search_date=24122026&expected_price_uuid=01a2a930-e437-8031-61dd-8aed7d52720f&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=S9Vm-OGYoCWpfVUeBFB1pQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=319"
    },
-   "2027-11-25": {
-    "s": 0,
-    "a": "KE",
-    "m": 155,
-    "l": "https://www.aviasales.com/search/HND2511GMP1?t=KE18271320001827141300000155HNDGMP_bfd378d54e083142c5c60db6bfc0663b_30873&search_date=22122026&expected_price_uuid=01a29df8-ad5f-8031-6942-3d8dfd1110d5&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ruudbpqHiTxFmhAu_ybHTA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=350"
-   },
    "2027-12-22": {
     "s": 1,
     "a": "FM",
@@ -2199,29 +2328,25 @@
    },
    "2027-10-28": {
     "s": 1,
-    "a": "NH",
-    "m": 375,
-    "l": "https://www.aviasales.com/search/HND2810GMP1?t=MM18247176001824740100000375HNDITMKIXGMP_702e40644b628b146221e2a493a9f975_14760&search_date=29122026&expected_price_uuid=01a2c32b-cddd-8030-e9d1-3bcda5091aa6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HFqZeD2tKT_qaNfNQocbXQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=169"
+    "a": "JL",
+    "m": 525,
+    "l": "https://www.aviasales.com/search/HND2810GMP1?t=MM18247113001824742800000525HNDNGOGMP_5c7c8c2ad4d6ea1def0236a97932779b_14180&search_date=01012027&expected_price_uuid=01a2d07f-4e34-8031-2e06-f505585ead69&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VI0ItI5LPD8TGD1eXMVlUQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=160"
    }
   },
   "seen": {
-   "2027-10-01": "2027-01-01T02:54:25.207Z",
+   "2027-10-01": "2027-01-01T17:36:31.308Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-07": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
+   "2027-10-07": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z",
-   "2027-10-19": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2026-12-29T09:14:42.310Z",
-   "2027-10-25": "2026-12-29T09:14:42.310Z",
-   "2027-10-26": "2027-01-01T02:54:25.207Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-19": "2027-01-01T17:36:31.308Z",
+   "2027-10-26": "2027-01-01T17:36:31.308Z",
    "2027-11-10": "2026-12-30T08:52:41.484Z",
-   "2027-11-11": "2026-12-29T09:14:42.310Z",
-   "2027-11-14": "2027-01-01T02:54:25.207Z",
+   "2027-11-14": "2027-01-01T17:36:31.308Z",
    "2027-11-15": "2026-12-31T09:31:06.209Z",
-   "2027-11-25": "2026-12-29T09:14:42.310Z",
    "2027-12-22": "2027-01-01T02:54:25.207Z",
-   "2027-10-28": "2027-01-01T02:54:25.207Z"
+   "2027-10-28": "2027-01-01T17:36:31.308Z"
   }
  },
  "GMP-HND|travelpayouts": {
@@ -2230,23 +2355,23 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {
    "2027-10-01": 247,
    "2027-10-02": 285,
-   "2027-10-05": 174,
+   "2027-10-05": 176,
    "2027-10-07": 184,
-   "2027-10-08": 183,
+   "2027-10-08": 198,
    "2027-10-09": 257,
    "2027-10-10": 225,
    "2027-10-11": 216,
    "2027-10-12": 141,
-   "2027-10-23": 179,
+   "2027-10-23": 176,
    "2027-10-24": 176,
    "2027-10-27": 144,
    "2027-11-03": 279,
    "2027-11-09": 273,
-   "2027-11-13": 264,
+   "2027-11-13": 272,
    "2027-11-19": 270,
    "2027-11-21": 267,
    "2027-12-04": 281,
@@ -2262,9 +2387,10 @@
    "2027-11-17": 272,
    "2027-10-16": 189,
    "2027-10-21": 145,
-   "2027-10-22": 154,
+   "2027-10-22": 182,
    "2027-10-30": 189,
-   "2027-10-15": 154
+   "2027-10-15": 154,
+   "2027-10-04": 139
   },
   "info": {
    "2027-10-01": {
@@ -2283,7 +2409,7 @@
     "s": 1,
     "a": "MM",
     "m": 885,
-    "l": "https://www.aviasales.com/search/GMP0510HND1?t=MM18227559001822809000000885GMPKIXHND_c45b693c8b31643c7b42108b1afb0ebd_15218&search_date=27122026&expected_price_uuid=01a2b5aa-6ed7-8031-68c1-9c149043586c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=haj_9NS0qmH5qqcM_kQOyQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=174"
+    "l": "https://www.aviasales.com/search/GMP0510HND1?t=MM18227559001822809000000885GMPKIXHND_c45b693c8b31643c7b42108b1afb0ebd_15596&search_date=01012027&expected_price_uuid=01a2d0d3-d7a4-8030-ee12-190523d9931f&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=haj_9NS0qmH5qqcM_kQOyQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=176"
    },
    "2027-10-07": {
     "s": 1,
@@ -2294,8 +2420,8 @@
    "2027-10-08": {
     "s": 1,
     "a": "MM",
-    "m": 640,
-    "l": "https://www.aviasales.com/search/GMP0810HND1?t=MM18229944001823032800000640GMPNGOHND_7441581018bdf0a9224881778299e4e6_15911&search_date=30122026&expected_price_uuid=01a2c720-6c4d-8030-24e4-8534810069dd&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NQUy3aTTVeRG1GqRf-SvQQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=183"
+    "m": 1265,
+    "l": "https://www.aviasales.com/search/GMP0810HND1?t=MM18229944001823070300001265GMPNGOHND_4878124fd647509b2e884f4fec7abdf6_17545&search_date=01012027&expected_price_uuid=01a2d1fb-a6a7-8030-29b1-46aa2532771c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WRqe4JUfjX7OsjtPEOyxuQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=198"
    },
    "2027-10-09": {
     "s": 1,
@@ -2325,7 +2451,7 @@
     "s": 1,
     "a": "MM",
     "m": 335,
-    "l": "https://www.aviasales.com/search/GMP2310HND1?t=MM18242970001824317100000335GMPKIXHND_bcb35474d408d503aed9b42d7f9403b5_15652&search_date=31122026&expected_price_uuid=01a2cbcf-cede-8040-6e11-0e8592060bdb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9DSeNCec5zsc6INduunPog&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=179"
+    "l": "https://www.aviasales.com/search/GMP2310HND1?t=MM18242970001824317100000335GMPKIXHND_bcb35474d408d503aed9b42d7f9403b5_15543&search_date=01012027&expected_price_uuid=01a2d065-e2b9-8040-2f9b-c2a94047afde&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9DSeNCec5zsc6INduunPog&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=176"
    },
    "2027-10-24": {
     "s": 1,
@@ -2355,7 +2481,7 @@
     "s": 0,
     "a": "JL",
     "m": 125,
-    "l": "https://www.aviasales.com/search/GMP1311HND1?t=JL18261348001826142300000125GMPHND_4802b37fc135897c2c7392e1ece6c2de_23066&search_date=28122026&expected_price_uuid=01a2bec3-e9fc-8040-2d61-46f2f92b1c9b&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH1%7CR1%7CTBC1&itinerary_key=sUdrjXta4zCcBQpqvZlfvg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=264"
+    "l": "https://www.aviasales.com/search/GMP1311HND1?t=JL18261348001826142300000125GMPHND_4802b37fc135897c2c7392e1ece6c2de_24078&search_date=01012027&expected_price_uuid=01a2d052-f1a1-8040-238a-f2ef824ecbec&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH1%7CR1%7CTBC1&itinerary_key=sUdrjXta4zCcBQpqvZlfvg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=272"
    },
    "2027-11-19": {
     "s": 0,
@@ -2450,8 +2576,8 @@
    "2027-10-22": {
     "s": 1,
     "a": "MM",
-    "m": 640,
-    "l": "https://www.aviasales.com/search/GMP2210HND1?t=MM18242040001824242400000640GMPNGOHND_afc07dbc4487dda9ea1aea1500813339_13566&search_date=30122026&expected_price_uuid=01a2c8b9-be41-8030-e557-ed26cde0c8db&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NQUy3aTTVeRG1GqRf-SvQQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=154"
+    "m": 1265,
+    "l": "https://www.aviasales.com/search/GMP2210HND1?t=MM18242040001824279900001265GMPNGOHND_9be6c9b09b2447435f8d3f3e0be41397_16086&search_date=01012027&expected_price_uuid=01a2d0eb-8430-8030-2f7f-fccb017ec5b2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WRqe4JUfjX7OsjtPEOyxuQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=182"
    },
    "2027-10-30": {
     "s": 1,
@@ -2464,42 +2590,49 @@
     "a": "MM",
     "m": 640,
     "l": "https://www.aviasales.com/search/GMP1510HND1?t=MM18235992001823637600000640GMPNGOHND_ac396dd43f14af0ff40baf5439e900c9_13585&search_date=31122026&expected_price_uuid=01a2ccd5-f0aa-8030-6183-ab1d640564f3&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NQUy3aTTVeRG1GqRf-SvQQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=154"
+   },
+   "2027-10-04": {
+    "s": 1,
+    "a": "MM",
+    "m": 560,
+    "l": "https://www.aviasales.com/search/GMP0410HND1?t=MM18226554001822689000000560GMPKIXHND_b6a9ba40e48dd99325451eb80abcf842_12326&search_date=01012027&expected_price_uuid=01a2d06c-14f9-8031-644d-de4816c16162&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VQccwSONdSNSfKZ1ybalXQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=139"
    }
   },
   "seen": {
    "2027-10-01": "2026-12-30T08:52:41.484Z",
    "2027-10-02": "2026-12-30T08:52:41.484Z",
-   "2027-10-05": "2027-01-01T02:54:25.207Z",
+   "2027-10-05": "2027-01-01T17:36:31.308Z",
    "2027-10-07": "2026-12-30T08:52:41.484Z",
-   "2027-10-08": "2027-01-01T02:54:25.207Z",
-   "2027-10-09": "2027-01-01T02:54:25.207Z",
-   "2027-10-10": "2027-01-01T02:54:25.207Z",
-   "2027-10-11": "2027-01-01T02:54:25.207Z",
+   "2027-10-08": "2027-01-01T17:36:31.308Z",
+   "2027-10-09": "2027-01-01T17:36:31.308Z",
+   "2027-10-10": "2027-01-01T17:36:31.308Z",
+   "2027-10-11": "2027-01-01T17:36:31.308Z",
    "2027-10-12": "2027-01-01T02:54:25.207Z",
-   "2027-10-23": "2027-01-01T02:54:25.207Z",
-   "2027-10-24": "2027-01-01T02:54:25.207Z",
-   "2027-10-27": "2027-01-01T02:54:25.207Z",
-   "2027-11-03": "2027-01-01T02:54:25.207Z",
-   "2027-11-09": "2027-01-01T02:54:25.207Z",
-   "2027-11-13": "2027-01-01T02:54:25.207Z",
-   "2027-11-19": "2027-01-01T02:54:25.207Z",
-   "2027-11-21": "2027-01-01T02:54:25.207Z",
-   "2027-12-04": "2027-01-01T02:54:25.207Z",
-   "2027-12-05": "2027-01-01T02:54:25.207Z",
-   "2027-12-08": "2027-01-01T02:54:25.207Z",
-   "2027-12-09": "2027-01-01T02:54:25.207Z",
-   "2027-12-15": "2027-01-01T02:54:25.207Z",
+   "2027-10-23": "2027-01-01T17:36:31.308Z",
+   "2027-10-24": "2027-01-01T17:36:31.308Z",
+   "2027-10-27": "2027-01-01T17:36:31.308Z",
+   "2027-11-03": "2027-01-01T17:36:31.308Z",
+   "2027-11-09": "2027-01-01T17:36:31.308Z",
+   "2027-11-13": "2027-01-01T17:36:31.308Z",
+   "2027-11-19": "2027-01-01T17:36:31.308Z",
+   "2027-11-21": "2027-01-01T17:36:31.308Z",
+   "2027-12-04": "2027-01-01T17:36:31.308Z",
+   "2027-12-05": "2027-01-01T17:36:31.308Z",
+   "2027-12-08": "2027-01-01T17:36:31.308Z",
+   "2027-12-09": "2027-01-01T17:36:31.308Z",
+   "2027-12-15": "2027-01-01T17:36:31.308Z",
    "2027-12-17": "2026-12-30T08:52:41.484Z",
    "2027-12-20": "2027-01-01T02:54:25.207Z",
-   "2027-11-08": "2027-01-01T02:54:25.207Z",
-   "2027-11-12": "2027-01-01T02:54:25.207Z",
-   "2027-11-16": "2027-01-01T02:54:25.207Z",
-   "2027-11-17": "2027-01-01T02:54:25.207Z",
-   "2027-10-16": "2027-01-01T02:54:25.207Z",
-   "2027-10-21": "2027-01-01T02:54:25.207Z",
-   "2027-10-22": "2027-01-01T02:54:25.207Z",
-   "2027-10-30": "2027-01-01T02:54:25.207Z",
-   "2027-10-15": "2027-01-01T02:54:25.207Z"
+   "2027-11-08": "2027-01-01T17:36:31.308Z",
+   "2027-11-12": "2027-01-01T17:36:31.308Z",
+   "2027-11-16": "2027-01-01T17:36:31.308Z",
+   "2027-11-17": "2027-01-01T17:36:31.308Z",
+   "2027-10-16": "2027-01-01T17:36:31.308Z",
+   "2027-10-21": "2027-01-01T17:36:31.308Z",
+   "2027-10-22": "2027-01-01T17:36:31.308Z",
+   "2027-10-30": "2027-01-01T17:36:31.308Z",
+   "2027-10-15": "2027-01-01T17:36:31.308Z",
+   "2027-10-04": "2027-01-01T17:36:31.308Z"
   }
  },
  "BLQ-ICN|travelpayouts": {
@@ -2508,7 +2641,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2519,7 +2652,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2530,7 +2663,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2541,7 +2674,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2552,7 +2685,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2563,7 +2696,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2574,7 +2707,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2585,7 +2718,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2596,7 +2729,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2607,7 +2740,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2618,7 +2751,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2629,7 +2762,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2640,7 +2773,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2651,7 +2784,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2662,7 +2795,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2673,7 +2806,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2684,7 +2817,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2695,7 +2828,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2706,7 +2839,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2717,7 +2850,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2728,7 +2861,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2739,7 +2872,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2750,7 +2883,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2761,7 +2894,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2772,7 +2905,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2783,7 +2916,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2794,7 +2927,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2805,7 +2938,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2816,7 +2949,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2827,7 +2960,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2838,7 +2971,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2849,7 +2982,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2860,7 +2993,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2871,7 +3004,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2882,7 +3015,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2893,7 +3026,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2904,7 +3037,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2915,7 +3048,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2926,7 +3059,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2937,7 +3070,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2948,7 +3081,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2959,7 +3092,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2970,7 +3103,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2981,7 +3114,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -2992,7 +3125,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3003,7 +3136,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3014,7 +3147,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3025,7 +3158,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3036,7 +3169,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3047,7 +3180,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3058,7 +3191,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3069,7 +3202,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3080,7 +3213,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3091,7 +3224,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3102,7 +3235,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3113,7 +3246,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3124,7 +3257,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3135,7 +3268,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3146,7 +3279,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3157,7 +3290,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3168,7 +3301,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3179,7 +3312,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3190,7 +3323,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
@@ -3201,7 +3334,7 @@
   "stops": 1,
   "cached": true,
   "source": "Travelpayouts (Aviasales)",
-  "checkedAt": "2027-01-01T02:54:25.207Z",
+  "checkedAt": "2027-01-01T17:36:31.308Z",
   "days": {},
   "info": {},
   "seen": {}
