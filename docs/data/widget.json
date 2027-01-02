@@ -1,6 +1,6 @@
 {
  "v": 1,
- "checkedAt": "2027-01-01T17:36:31.308Z",
+ "checkedAt": "2027-01-02T09:20:26.243Z",
  "budget": 800,
  "tiers": [
   600,
@@ -26,7 +26,7 @@
     "url": "https://www.aviasales.com/search/MXP2810ICN1?t=EY18247641001824847200000965MXPAUHICN_00897cec31229425c3bbb97aeab4fa54_37614&search_date=01012027&expected_price_uuid=01a2d135-818f-8030-68d5-2795a4245fa4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KFXu1ZM1yyEyffAPsw3RUA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=425",
     "dur": 965,
     "layoverCheck": true,
-    "seen": "2027-01-01T17:36:31.308Z"
+    "seen": "2027-01-02T09:20:26.243Z"
    }
   ],
   "mid": [
@@ -37,10 +37,10 @@
     "price": 59,
     "stops": 0,
     "airline": "MM",
-    "url": "https://www.aviasales.com/search/ICN1910KIX1?t=MM18239412001823947800000110ICNKIX_dc9c83c07ea6e9da6b7ed7ec0241a91a_5202&search_date=31122026&expected_price_uuid=01a2ce11-f17c-8040-2944-aa803e499f3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=59",
+    "url": "https://www.aviasales.com/search/ICN1910KIX1?t=MM18239412001823947800000110ICNKIX_dc9c83c07ea6e9da6b7ed7ec0241a91a_5197&search_date=02012027&expected_price_uuid=01a2d402-76c4-8040-6e43-e8526f8c83a1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uqzwrUY-o0D2eEVr9EN7lA&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=59",
     "dur": 110,
     "layoverCheck": false,
-    "seen": "2027-01-01T17:36:31.308Z"
+    "seen": "2027-01-02T09:20:26.243Z"
    },
    {
     "from": "GMP",
@@ -49,22 +49,22 @@
     "price": 67,
     "stops": 0,
     "airline": "MM",
-    "url": "https://www.aviasales.com/search/GMP1910KIX1?t=MM18239451001823951400000105GMPKIX_2a61857ac16cd81320777bd1dc2ba719_5957&search_date=31122026&expected_price_uuid=01a2ce11-f17c-8040-2944-aa803e499f3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=67",
+    "url": "https://www.aviasales.com/search/GMP1910KIX1?t=MM18239451001823951400000105GMPKIX_2a61857ac16cd81320777bd1dc2ba719_5952&search_date=02012027&expected_price_uuid=01a2d402-76c4-8040-6e43-e8526f8c83a1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zunaT8rPz6tOmSaDbdQ9Rg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=67",
     "dur": 105,
     "layoverCheck": false,
-    "seen": "2027-01-01T17:36:31.308Z"
+    "seen": "2027-01-02T09:20:26.243Z"
    },
    {
-    "from": "KIX",
-    "to": "GMP",
-    "date": "2027-10-24",
+    "from": "ICN",
+    "to": "HND",
+    "date": "2027-10-27",
     "price": 86,
     "stops": 0,
     "airline": "MM",
-    "url": "https://www.aviasales.com/search/KIX2410GMP1?t=MM18243876001824394500000115KIXGMP_be300f2291af660803542a46fa59676b_7634&search_date=01012027&expected_price_uuid=01a2d251-3656-8040-66e1-ee05c99909be&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P9bueo3zfz_2eQ3h7UHkWg&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=86",
-    "dur": 115,
+    "url": "https://www.aviasales.com/search/ICN2710HND1?t=MM18246765001824684900000140ICNHND_9af1222cad43f6224ec6927130af6e2e_7567&search_date=01012027&expected_price_uuid=01a2d278-c856-8040-2a22-31c8322f30d3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2wSMSSP8smkyl4UXgCp0jw&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=86",
+    "dur": 140,
     "layoverCheck": false,
-    "seen": "2027-01-01T17:36:31.308Z"
+    "seen": "2027-01-02T09:20:26.243Z"
    }
   ],
   "back": [
@@ -78,7 +78,7 @@
     "url": "https://www.aviasales.com/search/HND1510FCO1?t=CA18235890001823625000001020HNDPEKFCO_060c0aef10b2afa977302a27544a7748_41866&search_date=01012027&expected_price_uuid=01a2cfd1-d947-8030-68a5-3b256f8efb43&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=PWWACrPFK9ZjsIJQDmBoLQ&origin_airports=0&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=473",
     "dur": 1020,
     "layoverCheck": true,
-    "seen": "2027-01-01T17:36:31.308Z"
+    "seen": "2027-01-02T09:20:26.243Z"
    }
   ]
  },

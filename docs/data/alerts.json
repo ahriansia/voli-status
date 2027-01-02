@@ -25,5 +25,32 @@
   "text": "Primi prezzi visti per FUK → ICN, 10/2027.",
   "at": "2026-12-31T09:31:06.209Z",
   "sent": null
+ },
+ {
+  "key": "primi:HND-MXP:2027-11",
+  "type": "disponibilità",
+  "prio": "bassa",
+  "title": "Primi prezzi",
+  "text": "Primi prezzi visti per HND → MXP, 11/2027.",
+  "at": "2027-01-02T09:20:26.243Z",
+  "sent": null
+ },
+ {
+  "key": "primi:NRT-MXP:2027-11",
+  "type": "disponibilità",
+  "prio": "bassa",
+  "title": "Primi prezzi",
+  "text": "Primi prezzi visti per NRT → MXP, 11/2027.",
+  "at": "2027-01-02T09:20:26.243Z",
+  "sent": null
+ },
+ {
+  "key": "primi:ICN-FCO:2027-12",
+  "type": "disponibilità",
+  "prio": "bassa",
+  "title": "Primi prezzi",
+  "text": "Primi prezzi visti per ICN → FCO, 12/2027.",
+  "at": "2027-01-02T09:20:26.243Z",
+  "sent": null
  }
 ]
